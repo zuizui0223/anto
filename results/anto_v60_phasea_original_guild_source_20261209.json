@@ -1,0 +1,175 @@
+{
+  "analysis_type": "V60_ORIGINAL_MERTENSIA_GUILD_SOURCE_ONLY",
+  "by_original_water_code": {
+    "A": {
+      "bee_sum": 88,
+      "n": 38,
+      "n_nonbee_positive": 11,
+      "nonbee_sum": 28
+    },
+    "C": {
+      "bee_sum": 72,
+      "n": 32,
+      "n_nonbee_positive": 11,
+      "nonbee_sum": 57
+    },
+    "D": {
+      "bee_sum": 63,
+      "n": 35,
+      "n_nonbee_positive": 10,
+      "nonbee_sum": 26
+    }
+  },
+  "by_original_week": {
+    "1": {
+      "bee_sum": 116,
+      "n": 28,
+      "n_bomb_positive": 25,
+      "n_nonbee_positive": 23,
+      "n_zero_guild_total": 3,
+      "nonbee_sum": 95,
+      "overall_sum": 211
+    },
+    "2": {
+      "bee_sum": 57,
+      "n": 27,
+      "n_bomb_positive": 24,
+      "n_nonbee_positive": 5,
+      "n_zero_guild_total": 3,
+      "nonbee_sum": 8,
+      "overall_sum": 66
+    },
+    "3": {
+      "bee_sum": 26,
+      "n": 27,
+      "n_bomb_positive": 18,
+      "n_nonbee_positive": 2,
+      "n_zero_guild_total": 9,
+      "nonbee_sum": 4,
+      "overall_sum": 30
+    },
+    "4": {
+      "bee_sum": 24,
+      "n": 23,
+      "n_bomb_positive": 9,
+      "n_nonbee_positive": 2,
+      "n_zero_guild_total": 14,
+      "nonbee_sum": 4,
+      "overall_sum": 28
+    }
+  },
+  "column_status_counts": {
+    "mVisRate": {
+      "NONINTEGER": 74,
+      "NONNEGATIVE_FINITE": 105,
+      "ZERO": 29
+    },
+    "sBombVis": {
+      "NONNEGATIVE_FINITE": 105,
+      "ZERO": 29
+    },
+    "sNonBombVis": {
+      "NONNEGATIVE_FINITE": 105,
+      "ZERO": 73
+    },
+    "sVis": {
+      "NONNEGATIVE_FINITE": 105,
+      "ZERO": 29
+    },
+    "sbbVis": {
+      "NONNEGATIVE_FINITE": 105,
+      "ZERO": 76
+    },
+    "sflyVisits": {
+      "NONNEGATIVE_FINITE": 105,
+      "ZERO": 90
+    }
+  },
+  "guild_count_additivity": {
+    "plants_with_defined_two_guild_share": 76,
+    "sBomb_plus_sNonBomb_differs_from_sVis": 1,
+    "sBomb_plus_sNonBomb_equals_sVis": 104,
+    "sbb_plus_sfly_differs_from_nonbomb": 1,
+    "sbb_plus_sfly_equals_nonbomb": 104
+  },
+  "original_author_metadata": {
+    "bounded_source_field_definitions": {
+      "mVisRate": [
+        "mVisRate - M ean pollinator visitation rate per plant"
+      ],
+      "mseed": [],
+      "sBombVis": [],
+      "sNonBombVis": [
+        "sNonBombVis – Sum of Non-Bombus Visits"
+      ],
+      "sVis": [
+        "sVis – Sum of visits"
+      ],
+      "sbbVis": [
+        "sbbVis – Sum of Solitary bee visits"
+      ],
+      "sflyVisits": [
+        "sflyVisits – Sum of fly visits"
+      ]
+    },
+    "double_digest_original_author_docx": true
+  },
+  "original_biological_studies_added": 0,
+  "original_columns": [
+    "sBombVis",
+    "sNonBombVis",
+    "sVis",
+    "sbbVis",
+    "sflyVisits"
+  ],
+  "original_plant_ids_exported": false,
+  "original_seed_values_accessed": false,
+  "source_count_descriptives": {
+    "mVisRate": {
+      "max": 2.3,
+      "median": 0.133333333,
+      "min": 0,
+      "n_valid": 105,
+      "sum": 32.13148394000001
+    },
+    "sBombVis": {
+      "max": 10,
+      "median": 2,
+      "min": 0,
+      "n_valid": 105,
+      "sum": 223
+    },
+    "sNonBombVis": {
+      "max": 15,
+      "median": 0,
+      "min": 0,
+      "n_valid": 105,
+      "sum": 111
+    },
+    "sVis": {
+      "max": 23,
+      "median": 2,
+      "min": 0,
+      "n_valid": 105,
+      "sum": 335
+    },
+    "sbbVis": {
+      "max": 14,
+      "median": 0,
+      "min": 0,
+      "n_valid": 105,
+      "sum": 90
+    },
+    "sflyVisits": {
+      "max": 4,
+      "median": 0,
+      "min": 0,
+      "n_valid": 105,
+      "sum": 24
+    }
+  },
+  "source_guild_predictor_admitted_without_new_protocol": false,
+  "source_original_115_plant_rows": 115,
+  "source_same_105_complete_candidate_cohort": 105,
+  "visitor_seed_predictive_model_fitted": false
+}
