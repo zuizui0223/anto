@@ -1,0 +1,4191 @@
+{
+  "analysis_type": "V61_ORIGINAL_MERTENSIA_WITHHELD_WEEK_GUILD_SHARE_RESCUE",
+  "exact_parent_v59_original_risk_replay_max_differences": {
+    "array20__linear_week": 0,
+    "array20__linear_week_vwc": 0,
+    "safe16__linear_week": 0,
+    "safe16__linear_week_vwc": 0,
+    "water3__linear_week": 0,
+    "water3__linear_week_vwc": 0,
+    "week4__linear_week": 0,
+    "week4__linear_week_vwc": 0
+  },
+  "full_8_registered_original_contexts": {
+    "array20__linear_week": {
+      "by_original_water_code": {
+        "A": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0014086749598861952,
+            "base_R2_mse": 0.2413574437735352,
+            "gain_R2_R3": 0.0011139459451481315,
+            "squared_correction_d2": 0.0002947290147379863,
+            "with_share_R3_mse": 0.24024349782838708
+          },
+          "gain_R0_R1": -0.0021365953960034156,
+          "gain_R0_R3": -0.006473856615670098,
+          "gain_R2_R3": 0.0011139459451481315,
+          "mse": {
+            "R0": 0.23376964121271698,
+            "R1": 0.2359062366087204,
+            "R2": 0.2413574437735352,
+            "R3": 0.24024349782838708,
+            "R4": 0.23667092703683734
+          },
+          "n": 38
+        },
+        "C": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.005487307917441832,
+            "base_R2_mse": 0.07502238027357035,
+            "gain_R2_R3": -0.006454493957587459,
+            "squared_correction_d2": 0.0009671860401456213,
+            "with_share_R3_mse": 0.0814768742311578
+          },
+          "gain_R0_R1": 0.0055183140936215375,
+          "gain_R0_R3": 0.021671120932600596,
+          "gain_R2_R3": -0.006454493957587459,
+          "mse": {
+            "R0": 0.1031479951637584,
+            "R1": 0.09762968107013686,
+            "R2": 0.07502238027357035,
+            "R3": 0.0814768742311578,
+            "R4": 0.0805258612411345
+          },
+          "n": 32
+        },
+        "D": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0017867334667092734,
+            "base_R2_mse": 0.13123384887493608,
+            "gain_R2_R3": -0.002110927071499652,
+            "squared_correction_d2": 0.0003241936047903949,
+            "with_share_R3_mse": 0.13334477594643573
+          },
+          "gain_R0_R1": 0.016977533594091904,
+          "gain_R0_R3": 0.027397278206286985,
+          "gain_R2_R3": -0.002110927071499652,
+          "mse": {
+            "R0": 0.16074205415272272,
+            "R1": 0.14376452055863082,
+            "R2": 0.13123384887493608,
+            "R3": 0.13334477594643573,
+            "R4": 0.13300066011142928
+          },
+          "n": 35
+        }
+      },
+      "by_original_week": {
+        "1": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0008342109946315277,
+            "base_R2_mse": 0.1327981359587397,
+            "gain_R2_R3": -0.0013170693205840078,
+            "squared_correction_d2": 0.00048285832595248003,
+            "with_share_R3_mse": 0.13411520527932372
+          },
+          "gain_R0_R1": 0.026006067362502605,
+          "gain_R0_R3": 0.04278773865906538,
+          "gain_R2_R3": -0.0013170693205840078,
+          "mse": {
+            "R0": 0.1769029439383891,
+            "R1": 0.1508968765758865,
+            "R2": 0.1327981359587397,
+            "R3": 0.13411520527932372,
+            "R4": 0.13335816666253947
+          },
+          "n": 28
+        },
+        "2": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0015009289720445138,
+            "base_R2_mse": 0.12334025988116899,
+            "gain_R2_R3": -0.00204156767900511,
+            "squared_correction_d2": 0.0005406387069605979,
+            "with_share_R3_mse": 0.1253818275601741
+          },
+          "gain_R0_R1": -0.015048168453245678,
+          "gain_R0_R3": -0.008045083436457198,
+          "gain_R2_R3": -0.00204156767900511,
+          "mse": {
+            "R0": 0.1173367441237169,
+            "R1": 0.13238491257696258,
+            "R2": 0.12334025988116899,
+            "R3": 0.1253818275601741,
+            "R4": 0.12334650015345577
+          },
+          "n": 27
+        },
+        "3": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.003847796618080543,
+            "base_R2_mse": 0.1313996486112133,
+            "gain_R2_R3": -0.004705238172840742,
+            "squared_correction_d2": 0.0008574415547601875,
+            "with_share_R3_mse": 0.13610488678405405
+          },
+          "gain_R0_R1": -0.0010745566712978688,
+          "gain_R0_R3": -0.03342505522134566,
+          "gain_R2_R3": -0.004705238172840742,
+          "mse": {
+            "R0": 0.10267983156270839,
+            "R1": 0.10375438823400626,
+            "R2": 0.1313996486112133,
+            "R3": 0.13610488678405405,
+            "R4": 0.13219923745738504
+          },
+          "n": 27
+        },
+        "4": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.000731581627575149,
+            "base_R2_mse": 0.2421373220274922,
+            "gain_R2_R3": -0.0008284612718897078,
+            "squared_correction_d2": 0.00009687964431463193,
+            "with_share_R3_mse": 0.2429657832993819
+          },
+          "gain_R0_R1": 0.017250121476242775,
+          "gain_R0_R3": 0.057739613781506605,
+          "gain_R2_R3": -0.0008284612718897078,
+          "mse": {
+            "R0": 0.3007053970808885,
+            "R1": 0.28345527560464573,
+            "R2": 0.2421373220274922,
+            "R3": 0.2429657832993819,
+            "R4": 0.24311227430314505
+          },
+          "n": 23
+        }
+      },
+      "context": "linear_week",
+      "full_original_heldout_group_risks": [
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.002144121546359852,
+            "base_R2_mse": 0.053804061833380795,
+            "gain_R2_R3": -0.0035657549380719578,
+            "squared_correction_d2": 0.0014216333917121072,
+            "with_share_R3_mse": 0.05736981677145275
+          },
+          "fold": "1|1",
+          "mse": {
+            "R0": 0.07529041960790882,
+            "R1": 0.06347132664591225,
+            "R2": 0.053804061833380795,
+            "R3": 0.05736981677145275,
+            "R4": 0.06796265449811846
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 6,
+          "n_plant_with_visits_outside_train_rate_range": 2,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "1": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.003802470685169074,
+            "base_R2_mse": 0.15135590890224157,
+            "gain_R2_R3": 0.0036792904403701032,
+            "squared_correction_d2": 0.00012318024479895806,
+            "with_share_R3_mse": 0.14767661846187147
+          },
+          "fold": "1|2",
+          "mse": {
+            "R0": 0.2064010996329857,
+            "R1": 0.20478461594393876,
+            "R2": 0.15135590890224157,
+            "R3": 0.14767661846187147,
+            "R4": 0.13957378177328483
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 4,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "1": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0012340064377392818,
+            "base_R2_mse": 0.2145927110896851,
+            "gain_R2_R3": -0.0012435793762225478,
+            "squared_correction_d2": 0.000009572938483287774,
+            "with_share_R3_mse": 0.21583629046590766
+          },
+          "fold": "1|3",
+          "mse": {
+            "R0": 0.21844170246321845,
+            "R1": 0.1953792629640673,
+            "R2": 0.2145927110896851,
+            "R3": 0.21583629046590766,
+            "R4": 0.20502287543648903
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 6,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "1": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.004623496592013226,
+            "base_R2_mse": 0.14989275702832958,
+            "gain_R2_R3": -0.005398261799954757,
+            "squared_correction_d2": 0.0007747652079415413,
+            "with_share_R3_mse": 0.15529101882828433
+          },
+          "fold": "1|4",
+          "mse": {
+            "R0": 0.27919662714051346,
+            "R1": 0.2009465879909039,
+            "R2": 0.14989275702832958,
+            "R3": 0.15529101882828433,
+            "R4": 0.15723245422933757
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 3,
+          "n_plant_with_nonbombus_visit": 2,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "1": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.00016933159818879678,
+            "base_R2_mse": 0.1002873066089101,
+            "gain_R2_R3": 0.00009548695122305051,
+            "squared_correction_d2": 0.00007384464696576237,
+            "with_share_R3_mse": 0.10019181965768705
+          },
+          "fold": "1|5",
+          "mse": {
+            "R0": 0.12715017733010578,
+            "R1": 0.10722549779845518,
+            "R2": 0.1002873066089101,
+            "R3": 0.10019181965768705,
+            "R4": 0.1020140511550582
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 5,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "1": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.002651026531585196,
+            "base_R2_mse": 0.051020944398162446,
+            "gain_R2_R3": 0.0024542696263885402,
+            "squared_correction_d2": 0.0001967569051966488,
+            "with_share_R3_mse": 0.048566674771773906
+          },
+          "fold": "2|1",
+          "mse": {
+            "R0": 0.058394375677528365,
+            "R1": 0.0434061615918776,
+            "R2": 0.051020944398162446,
+            "R3": 0.048566674771773906,
+            "R4": 0.04655215041066797
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 1,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0076978534086000845,
+            "base_R2_mse": 0.13437649642079227,
+            "gain_R2_R3": -0.00837836527916097,
+            "squared_correction_d2": 0.0006805118705608459,
+            "with_share_R3_mse": 0.14275486169995324
+          },
+          "fold": "2|2",
+          "mse": {
+            "R0": 0.13165539445535226,
+            "R1": 0.1393303225438764,
+            "R2": 0.13437649642079227,
+            "R3": 0.14275486169995324,
+            "R4": 0.14672590972034538
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.004503675951301889,
+            "base_R2_mse": 0.15752241017465482,
+            "gain_R2_R3": -0.005811956777067612,
+            "squared_correction_d2": 0.0013082808257657188,
+            "with_share_R3_mse": 0.16333436695172243
+          },
+          "fold": "2|3",
+          "mse": {
+            "R0": 0.1826116355369559,
+            "R1": 0.18285147952827752,
+            "R2": 0.15752241017465482,
+            "R3": 0.16333436695172243,
+            "R4": 0.153550790904259
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 3,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.003452373655551065,
+            "base_R2_mse": 0.25741456955636577,
+            "gain_R2_R3": 0.0034204609504836503,
+            "squared_correction_d2": 0.00003191270506740654,
+            "with_share_R3_mse": 0.2539941086058821
+          },
+          "fold": "2|4",
+          "mse": {
+            "R0": 0.1879950466838863,
+            "R1": 0.27116494134442765,
+            "R2": 0.25741456955636577,
+            "R3": 0.2539941086058821,
+            "R4": 0.25144671068320346
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 2,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "2": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0004334185957057332,
+            "base_R2_mse": 0.007323201489247716,
+            "gain_R2_R3": 0.00012919042397443754,
+            "squared_correction_d2": 0.0003042281717312963,
+            "with_share_R3_mse": 0.007194011065273278
+          },
+          "fold": "2|5",
+          "mse": {
+            "R0": 0.01010855991588681,
+            "R1": 0.013689262492708224,
+            "R2": 0.007323201489247716,
+            "R3": 0.007194011065273278,
+            "R4": 0.007740198985264532
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 1,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.002231920274582351,
+            "base_R2_mse": 0.05195212183012845,
+            "gain_R2_R3": -0.002491896596640175,
+            "squared_correction_d2": 0.0002599763220578214,
+            "with_share_R3_mse": 0.054444018426768624
+          },
+          "fold": "3|1",
+          "mse": {
+            "R0": 0.050506800643646724,
+            "R1": 0.04697241044008602,
+            "R2": 0.05195212183012845,
+            "R3": 0.054444018426768624,
+            "R4": 0.05646183879861879
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 1,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.002455583359962947,
+            "base_R2_mse": 0.2967451142248532,
+            "gain_R2_R3": 0.0024485635336409795,
+            "squared_correction_d2": 0.000007019826321975765,
+            "with_share_R3_mse": 0.29429655069121224
+          },
+          "fold": "3|2",
+          "mse": {
+            "R0": 0.27496247362240267,
+            "R1": 0.2900354885150227,
+            "R2": 0.2967451142248532,
+            "R3": 0.29429655069121224,
+            "R4": 0.2882901671984729
+          },
+          "n": 4,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 3,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 101,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 4
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0004947812733008895,
+            "base_R2_mse": 0.08260241087147184,
+            "gain_R2_R3": 0.0004548177895535299,
+            "squared_correction_d2": 0.000039963483747353024,
+            "with_share_R3_mse": 0.08214759308191831
+          },
+          "fold": "3|3",
+          "mse": {
+            "R0": 0.053505645288336845,
+            "R1": 0.05449250348019516,
+            "R2": 0.08260241087147184,
+            "R3": 0.08214759308191831,
+            "R4": 0.08216390114784476
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 2,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0010454961358288622,
+            "base_R2_mse": 0.0529445875814927,
+            "gain_R2_R3": -0.0011353245323854275,
+            "squared_correction_d2": 0.00008982839655656502,
+            "with_share_R3_mse": 0.05407991211387813
+          },
+          "fold": "3|4",
+          "mse": {
+            "R0": 0.02167786890354732,
+            "R1": 0.018796733673934977,
+            "R2": 0.0529445875814927,
+            "R3": 0.05407991211387813,
+            "R4": 0.052796385292196525
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 4,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.01654149192999114,
+            "base_R2_mse": 0.21462790928915287,
+            "gain_R2_R3": -0.020048860226845183,
+            "squared_correction_d2": 0.00350736829685409,
+            "with_share_R3_mse": 0.23467676951599806
+          },
+          "fold": "3|5",
+          "mse": {
+            "R0": 0.16147841155566292,
+            "R1": 0.1611048421888113,
+            "R2": 0.21462790928915287,
+            "R3": 0.23467676951599806,
+            "R4": 0.22069130498702738
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 4,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.002131616240831478,
+            "base_R2_mse": 0.13547078051714384,
+            "gain_R2_R3": 0.0021020726152204405,
+            "squared_correction_d2": 0.000029543625611020574,
+            "with_share_R3_mse": 0.1333687079019234
+          },
+          "fold": "4|1",
+          "mse": {
+            "R0": 0.21730886501710214,
+            "R1": 0.20810234753946338,
+            "R2": 0.13547078051714384,
+            "R3": 0.1333687079019234,
+            "R4": 0.13159171874798473
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 1,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 1,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "4": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.002785856983632118,
+            "base_R2_mse": 0.09477684004413892,
+            "gain_R2_R3": 0.0027509909026080664,
+            "squared_correction_d2": 0.000034866081024043175,
+            "with_share_R3_mse": 0.09202584914153085
+          },
+          "fold": "4|2",
+          "mse": {
+            "R0": 0.16004229361294423,
+            "R1": 0.15505988418499986,
+            "R2": 0.09477684004413892,
+            "R3": 0.09202584914153085,
+            "R4": 0.08857237366753898
+          },
+          "n": 4,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 0,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 101,
+          "original_heldout_water_codes": {
+            "A": 1,
+            "C": 1,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "4": 4
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.009199211229555998,
+            "base_R2_mse": 0.6211924786079983,
+            "gain_R2_R3": -0.009314911526376202,
+            "squared_correction_d2": 0.00011570029682020971,
+            "with_share_R3_mse": 0.6305073901343745
+          },
+          "fold": "4|3",
+          "mse": {
+            "R0": 0.6943624186567763,
+            "R1": 0.6660889632889517,
+            "R2": 0.6211924786079983,
+            "R3": 0.6305073901343745,
+            "R4": 0.6363179595395194
+          },
+          "n": 4,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 1,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 101,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 1,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "4": 4
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0019978692702788984,
+            "base_R2_mse": 0.25059559052952307,
+            "gain_R2_R3": -0.002229570375536394,
+            "squared_correction_d2": 0.00023170110525752566,
+            "with_share_R3_mse": 0.25282516090505947
+          },
+          "fold": "4|4",
+          "mse": {
+            "R0": 0.2169084797713355,
+            "R1": 0.21248889898120554,
+            "R2": 0.25059559052952307,
+            "R3": 0.25282516090505947,
+            "R4": 0.2552336469477933
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 4,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "4": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0016316609393408406,
+            "base_R2_mse": 0.15498985535808724,
+            "gain_R2_R3": 0.001567712408637456,
+            "squared_correction_d2": 0.00006394853070335833,
+            "with_share_R3_mse": 0.15342214294944978
+          },
+          "fold": "4|5",
+          "mse": {
+            "R0": 0.26550371196787265,
+            "R1": 0.22638394328154013,
+            "R2": 0.15498985535808724,
+            "R3": 0.15342214294944978,
+            "R4": 0.15157882953304253
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 3,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 1,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "4": 5
+          }
+        }
+      ],
+      "group_equal_R2_to_R3_gain": -0.0020257812893079985,
+      "group_equal_model_mse": {
+        "R0": 0.17967510037419848,
+        "R1": 0.1730887737209328,
+        "R2": 0.16167440281778805,
+        "R3": 0.16370018410709605,
+        "R4": 0.16207598518280336
+      },
+      "n_groups_R3_better_than_R2": 10,
+      "n_original_heldout_groups": 20,
+      "n_original_plant_predictions": 105,
+      "n_weeks_R3_better_than_R2": 0,
+      "plant_weighted_R0_to_R3_gain": 0.013394038625407612,
+      "plant_weighted_R2_to_R3_gain": -0.0022675838879014643,
+      "plant_weighted_model_mse": {
+        "R0": 0.16961861053970292,
+        "R1": 0.16305090480883652,
+        "R2": 0.15395698802639385,
+        "R3": 0.1562245719142953,
+        "R4": 0.1545271037239633
+      },
+      "policy": "array20",
+      "week_equal_R0_to_R3_gain": 0.014764303445692295,
+      "week_equal_R2_to_R3_gain": -0.0022230841110798816,
+      "week_equal_model_mse": {
+        "R0": 0.17440622917642573,
+        "R1": 0.1676228632478753,
+        "R2": 0.15741884161965355,
+        "R3": 0.15964192573073344,
+        "R4": 0.15800404464413134
+      }
+    },
+    "array20__linear_week_vwc": {
+      "by_original_water_code": {
+        "A": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0012541544892153145,
+            "base_R2_mse": 0.21714917259246644,
+            "gain_R2_R3": -0.0013860069032018973,
+            "squared_correction_d2": 0.0001318524139866265,
+            "with_share_R3_mse": 0.21853517949566834
+          },
+          "gain_R0_R1": 0.004557852969325371,
+          "gain_R0_R3": -0.010659839531337478,
+          "gain_R2_R3": -0.0013860069032018973,
+          "mse": {
+            "R0": 0.20787533996433086,
+            "R1": 0.2033174869950055,
+            "R2": 0.21714917259246644,
+            "R3": 0.21853517949566834,
+            "R4": 0.214765252697846
+          },
+          "n": 38
+        },
+        "C": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.004523513492217189,
+            "base_R2_mse": 0.06602982673725422,
+            "gain_R2_R3": -0.004997354687608424,
+            "squared_correction_d2": 0.00047384119539124547,
+            "with_share_R3_mse": 0.07102718142486264
+          },
+          "gain_R0_R1": 0.004368037538745637,
+          "gain_R0_R3": 0.016532871475782987,
+          "gain_R2_R3": -0.004997354687608424,
+          "mse": {
+            "R0": 0.08756005290064563,
+            "R1": 0.08319201536189999,
+            "R2": 0.06602982673725422,
+            "R3": 0.07102718142486264,
+            "R4": 0.06993106458400297
+          },
+          "n": 32
+        },
+        "D": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.002280448515760644,
+            "base_R2_mse": 0.15024677677837076,
+            "gain_R2_R3": -0.0024148969913173335,
+            "squared_correction_d2": 0.0001344484755566518,
+            "with_share_R3_mse": 0.1526616737696881
+          },
+          "gain_R0_R1": 0.015818184844966554,
+          "gain_R0_R3": 0.027457551147412135,
+          "gain_R2_R3": -0.0024148969913173335,
+          "mse": {
+            "R0": 0.18011922491710022,
+            "R1": 0.16430104007213367,
+            "R2": 0.15024677677837076,
+            "R3": 0.1526616737696881,
+            "R4": 0.151655109657499
+          },
+          "n": 35
+        }
+      },
+      "by_original_week": {
+        "1": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.003383108949353304,
+            "base_R2_mse": 0.15152771639765733,
+            "gain_R2_R3": -0.0036254218715004727,
+            "squared_correction_d2": 0.00024231292214719962,
+            "with_share_R3_mse": 0.1551531382691578
+          },
+          "gain_R0_R1": 0.02827246926255092,
+          "gain_R0_R3": 0.04051029981052695,
+          "gain_R2_R3": -0.0036254218715004727,
+          "mse": {
+            "R0": 0.19566343807968475,
+            "R1": 0.16739096881713383,
+            "R2": 0.15152771639765733,
+            "R3": 0.1551531382691578,
+            "R4": 0.15233520676707415
+          },
+          "n": 28
+        },
+        "2": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0020167596857687746,
+            "base_R2_mse": 0.13030478507267945,
+            "gain_R2_R3": -0.0022511194981182925,
+            "squared_correction_d2": 0.00023435981234954425,
+            "with_share_R3_mse": 0.13255590457079774
+          },
+          "gain_R0_R1": -0.009043581507995613,
+          "gain_R0_R3": -0.0011595311820450649,
+          "gain_R2_R3": -0.0022511194981182925,
+          "mse": {
+            "R0": 0.13139637338875268,
+            "R1": 0.1404399548967483,
+            "R2": 0.13030478507267945,
+            "R3": 0.13255590457079774,
+            "R4": 0.1307665771454162
+          },
+          "n": 27
+        },
+        "3": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0028609335792621846,
+            "base_R2_mse": 0.12752474115518378,
+            "gain_R2_R3": -0.003261580807294301,
+            "squared_correction_d2": 0.0004006472280320876,
+            "with_share_R3_mse": 0.13078632196247808
+          },
+          "gain_R0_R1": -0.0021094138849896554,
+          "gain_R0_R3": -0.031527226886272366,
+          "gain_R2_R3": -0.003261580807294301,
+          "mse": {
+            "R0": 0.09925909507620571,
+            "R1": 0.10136850896119537,
+            "R2": 0.12752474115518378,
+            "R3": 0.13078632196247808,
+            "R4": 0.12779561417640498
+          },
+          "n": 27
+        },
+        "4": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.001991357898044612,
+            "base_R2_mse": 0.19213421452444013,
+            "gain_R2_R3": -0.0020326211466562827,
+            "squared_correction_d2": 0.00004126324861168803,
+            "with_share_R3_mse": 0.1941668356710964
+          },
+          "gain_R0_R1": 0.01635277477857508,
+          "gain_R0_R3": 0.03622810210188998,
+          "gain_R2_R3": -0.0020326211466562827,
+          "mse": {
+            "R0": 0.2303949377729864,
+            "R1": 0.2140421629944113,
+            "R2": 0.19213421452444013,
+            "R3": 0.1941668356710964,
+            "R4": 0.1939233718283243
+          },
+          "n": 23
+        }
+      },
+      "context": "linear_week_vwc",
+      "full_original_heldout_group_risks": [
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0019327048849040317,
+            "base_R2_mse": 0.06045964849810976,
+            "gain_R2_R3": -0.0024446015684917513,
+            "squared_correction_d2": 0.000511896683587718,
+            "with_share_R3_mse": 0.06290425006660151
+          },
+          "fold": "1|1",
+          "mse": {
+            "R0": 0.08181710403625338,
+            "R1": 0.072691676517829,
+            "R2": 0.06045964849810976,
+            "R3": 0.06290425006660151,
+            "R4": 0.06998954671331126
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 6,
+          "n_plant_with_visits_outside_train_rate_range": 2,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "1": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.00633568187802182,
+            "base_R2_mse": 0.24871409652934395,
+            "gain_R2_R3": -0.006451259567862022,
+            "squared_correction_d2": 0.00011557768984026004,
+            "with_share_R3_mse": 0.255165356097206
+          },
+          "fold": "1|2",
+          "mse": {
+            "R0": 0.31632673907239583,
+            "R1": 0.3089600704869332,
+            "R2": 0.24871409652934395,
+            "R3": 0.255165356097206,
+            "R4": 0.23858141379635628
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 4,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "1": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.004219506966531668,
+            "base_R2_mse": 0.1931576001222103,
+            "gain_R2_R3": -0.004409903801086912,
+            "squared_correction_d2": 0.00019039683455519577,
+            "with_share_R3_mse": 0.19756750392329722
+          },
+          "fold": "1|3",
+          "mse": {
+            "R0": 0.202532026014522,
+            "R1": 0.1731505295341951,
+            "R2": 0.1931576001222103,
+            "R3": 0.19756750392329722,
+            "R4": 0.1847658306514625
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 6,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "1": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.005921920725816869,
+            "base_R2_mse": 0.1546501168191902,
+            "gain_R2_R3": -0.006309382025097038,
+            "squared_correction_d2": 0.00038746129928015493,
+            "with_share_R3_mse": 0.16095949884428723
+          },
+          "fold": "1|4",
+          "mse": {
+            "R0": 0.27081097810119087,
+            "R1": 0.19377088248719493,
+            "R2": 0.1546501168191902,
+            "R3": 0.16095949884428723,
+            "R4": 0.16909975588010417
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 3,
+          "n_plant_with_nonbombus_visit": 2,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "1": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0005790389243191924,
+            "base_R2_mse": 0.11737525011163562,
+            "gain_R2_R3": 0.0005697379633755051,
+            "squared_correction_d2": 0.000009300960943672207,
+            "with_share_R3_mse": 0.11680551214826011
+          },
+          "fold": "1|5",
+          "mse": {
+            "R0": 0.139465483343098,
+            "R1": 0.11637318761616043,
+            "R2": 0.11737525011163562,
+            "R3": 0.11680551214826011,
+            "R4": 0.11640794615118849
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 5,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "1": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0006473027132341033,
+            "base_R2_mse": 0.12859195193889472,
+            "gain_R2_R3": 0.000631782103081846,
+            "squared_correction_d2": 0.00001552061015224346,
+            "with_share_R3_mse": 0.12796016983581288
+          },
+          "fold": "2|1",
+          "mse": {
+            "R0": 0.1530913132188567,
+            "R1": 0.12275138471051703,
+            "R2": 0.12859195193889472,
+            "R3": 0.12796016983581288,
+            "R4": 0.12719928527426436
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 1,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.003764398991312774,
+            "base_R2_mse": 0.12883242879390455,
+            "gain_R2_R3": -0.0040152105786208925,
+            "squared_correction_d2": 0.0002508115873081228,
+            "with_share_R3_mse": 0.13284763937252544
+          },
+          "fold": "2|2",
+          "mse": {
+            "R0": 0.12601050511001236,
+            "R1": 0.13567338083184832,
+            "R2": 0.12883242879390455,
+            "R3": 0.13284763937252544,
+            "R4": 0.13787670474572675
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.006389204037819951,
+            "base_R2_mse": 0.15898850001967055,
+            "gain_R2_R3": -0.007130208779090791,
+            "squared_correction_d2": 0.0007410047412708427,
+            "with_share_R3_mse": 0.16611870879876134
+          },
+          "fold": "2|3",
+          "mse": {
+            "R0": 0.17543410042943633,
+            "R1": 0.1812123237213609,
+            "R2": 0.15898850001967055,
+            "R3": 0.16611870879876134,
+            "R4": 0.15729283773098593
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 3,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0003891394446526866,
+            "base_R2_mse": 0.2193083248554903,
+            "gain_R2_R3": 0.0003886213009988704,
+            "squared_correction_d2": 5.181436538138489e-7,
+            "with_share_R3_mse": 0.21891970355449142
+          },
+          "fold": "2|4",
+          "mse": {
+            "R0": 0.17380002072167255,
+            "R1": 0.2370226980857467,
+            "R2": 0.2193083248554903,
+            "R3": 0.21891970355449142,
+            "R4": 0.21416935505124807
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 2,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "2": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.00025737917392109645,
+            "base_R2_mse": 0.010360448021793749,
+            "gain_R2_R3": 0.0001980545353343719,
+            "squared_correction_d2": 0.000059324638586723156,
+            "with_share_R3_mse": 0.010162393486459377
+          },
+          "fold": "2|5",
+          "mse": {
+            "R0": 0.020915555711396982,
+            "R1": 0.018338828182326083,
+            "R2": 0.010360448021793749,
+            "R3": 0.010162393486459377,
+            "R4": 0.010567425287679897
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 1,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.00014943167975708314,
+            "base_R2_mse": 0.0412659907076763,
+            "gain_R2_R3": -0.0002050032694476539,
+            "squared_correction_d2": 0.00005557158969057103,
+            "with_share_R3_mse": 0.041470993977123956
+          },
+          "fold": "3|1",
+          "mse": {
+            "R0": 0.04650678641617234,
+            "R1": 0.03860932818809626,
+            "R2": 0.0412659907076763,
+            "R3": 0.041470993977123956,
+            "R4": 0.04196552647328093
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 1,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0016331392064787124,
+            "base_R2_mse": 0.2058743620427944,
+            "gain_R2_R3": -0.0016376840874813559,
+            "squared_correction_d2": 0.000004544881002637413,
+            "with_share_R3_mse": 0.20751204613027577
+          },
+          "fold": "3|2",
+          "mse": {
+            "R0": 0.17732272641608277,
+            "R1": 0.18966713260229234,
+            "R2": 0.2058743620427944,
+            "R3": 0.20751204613027577,
+            "R4": 0.19928936296991362
+          },
+          "n": 4,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 3,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 101,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 4
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0004078393459886707,
+            "base_R2_mse": 0.1299793703532636,
+            "gain_R2_R3": 0.00040166281866807485,
+            "squared_correction_d2": 0.000006176527320614502,
+            "with_share_R3_mse": 0.12957770753459552
+          },
+          "fold": "3|3",
+          "mse": {
+            "R0": 0.10227856352266383,
+            "R1": 0.10493042162275619,
+            "R2": 0.1299793703532636,
+            "R3": 0.12957770753459552,
+            "R4": 0.12930294873321801
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 2,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0004945654472020794,
+            "base_R2_mse": 0.05381975874911768,
+            "gain_R2_R3": -0.0005180001083198646,
+            "squared_correction_d2": 0.0000234346611177827,
+            "with_share_R3_mse": 0.054337758857437544
+          },
+          "fold": "3|4",
+          "mse": {
+            "R0": 0.019429898398050458,
+            "R1": 0.022496359029608063,
+            "R2": 0.05381975874911768,
+            "R3": 0.054337758857437544,
+            "R4": 0.054168754183270294
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 4,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.011574189134683046,
+            "base_R2_mse": 0.21842430581101926,
+            "gain_R2_R3": -0.013298150893645055,
+            "squared_correction_d2": 0.001723961758962096,
+            "with_share_R3_mse": 0.23172245670466432
+          },
+          "fold": "3|5",
+          "mse": {
+            "R0": 0.16798665963134604,
+            "R1": 0.17011231444807315,
+            "R2": 0.21842430581101926,
+            "R3": 0.23172245670466432,
+            "R4": 0.22377771350299094
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 4,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0005065677554681363,
+            "base_R2_mse": 0.09093489983898748,
+            "gain_R2_R3": 0.0005013404217348305,
+            "squared_correction_d2": 0.000005227333733311803,
+            "with_share_R3_mse": 0.09043355941725265
+          },
+          "fold": "4|1",
+          "mse": {
+            "R0": 0.1463871948486799,
+            "R1": 0.14002943549054359,
+            "R2": 0.09093489983898748,
+            "R3": 0.09043355941725265,
+            "R4": 0.08880067429074413
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 1,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 1,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "4": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.000827916418375345,
+            "base_R2_mse": 0.07737379425537307,
+            "gain_R2_R3": 0.0008227893637860056,
+            "squared_correction_d2": 0.000005127054589330851,
+            "with_share_R3_mse": 0.07655100489158706
+          },
+          "fold": "4|2",
+          "mse": {
+            "R0": 0.12056860545907296,
+            "R1": 0.11738918337970475,
+            "R2": 0.07737379425537307,
+            "R3": 0.07655100489158706,
+            "R4": 0.07323604775756895
+          },
+          "n": 4,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 0,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 101,
+          "original_heldout_water_codes": {
+            "A": 1,
+            "C": 1,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "4": 4
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.011703092135362603,
+            "base_R2_mse": 0.4450042358757261,
+            "gain_R2_R3": -0.011817056243329405,
+            "squared_correction_d2": 0.00011396410796683725,
+            "with_share_R3_mse": 0.4568212921190555
+          },
+          "fold": "4|3",
+          "mse": {
+            "R0": 0.4727430075555987,
+            "R1": 0.44555396584614676,
+            "R2": 0.4450042358757261,
+            "R3": 0.4568212921190555,
+            "R4": 0.46212358616539095
+          },
+          "n": 4,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 1,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 101,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 1,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "4": 4
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0017424114626624209,
+            "base_R2_mse": 0.17855953029583455,
+            "gain_R2_R3": -0.0018255756734278095,
+            "squared_correction_d2": 0.0000831642107653808,
+            "with_share_R3_mse": 0.18038510596926235
+          },
+          "fold": "4|4",
+          "mse": {
+            "R0": 0.14438960160457437,
+            "R1": 0.1393708234278711,
+            "R2": 0.17855953029583455,
+            "R3": 0.18038510596926235,
+            "R4": 0.18268658127642337
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 4,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "4": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0007757379497788726,
+            "base_R2_mse": 0.19642053257272313,
+            "gain_R2_R3": 0.0007695914807087645,
+            "squared_correction_d2": 0.000006146469070137808,
+            "with_share_R3_mse": 0.19565094109201436
+          },
+          "fold": "4|5",
+          "mse": {
+            "R0": 0.29439062689074574,
+            "R1": 0.25483917147519636,
+            "R2": 0.19642053257272313,
+            "R3": 0.19565094109201436,
+            "R4": 0.1922725477047563
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 3,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 1,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "4": 5
+          }
+        }
+      ],
+      "group_equal_R2_to_R3_gain": -0.0027889228304106006,
+      "group_equal_model_mse": {
+        "R0": 0.1676103748250911,
+        "R1": 0.15914715488422004,
+        "R2": 0.15290475731063796,
+        "R3": 0.15569368014104856,
+        "R4": 0.15367869221699426
+      },
+      "n_groups_R3_better_than_R2": 8,
+      "n_original_heldout_groups": 20,
+      "n_original_plant_predictions": 105,
+      "n_weeks_R3_better_than_R2": 0,
+      "plant_weighted_R0_to_R3_gain": 0.010333259763749103,
+      "plant_weighted_R2_to_R3_gain": -0.0028295714954404694,
+      "plant_weighted_model_mse": {
+        "R0": 0.1619557855577499,
+        "R1": 0.1537023371420542,
+        "R2": 0.14879295429856032,
+        "R3": 0.1516225257940008,
+        "R4": 0.14958859530684485
+      },
+      "policy": "array20",
+      "week_equal_R0_to_R3_gain": 0.011012910961024885,
+      "week_equal_R2_to_R3_gain": -0.002792685830892344,
+      "week_equal_model_mse": {
+        "R0": 0.1641784610794074,
+        "R1": 0.1558103989173722,
+        "R2": 0.15037286428749017,
+        "R3": 0.1531655501183825,
+        "R4": 0.15120519247930492
+      }
+    },
+    "safe16__linear_week": {
+      "by_original_water_code": {
+        "A": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0030151428685077693,
+            "base_R2_mse": 0.24480736727743313,
+            "gain_R2_R3": 0.0027282808834626082,
+            "squared_correction_d2": 0.00028686198504511846,
+            "with_share_R3_mse": 0.24207908639397052
+          },
+          "gain_R0_R1": -0.01005047082418356,
+          "gain_R0_R3": -0.010842732233122127,
+          "gain_R2_R3": 0.0027282808834626082,
+          "mse": {
+            "R0": 0.2312363541608484,
+            "R1": 0.24128682498503196,
+            "R2": 0.24480736727743313,
+            "R3": 0.24207908639397052,
+            "R4": 0.2361684591183737
+          },
+          "n": 38
+        },
+        "C": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.005308022303007746,
+            "base_R2_mse": 0.09106263514440793,
+            "gain_R2_R3": -0.0062749792585462955,
+            "squared_correction_d2": 0.0009669569555385376,
+            "with_share_R3_mse": 0.09733761440295423
+          },
+          "gain_R0_R1": -0.0017431937917652685,
+          "gain_R0_R3": 0.00886879541418191,
+          "gain_R2_R3": -0.0062749792585462955,
+          "mse": {
+            "R0": 0.10620640981713614,
+            "R1": 0.1079496036089014,
+            "R2": 0.09106263514440793,
+            "R3": 0.09733761440295423,
+            "R4": 0.09493920574343978
+          },
+          "n": 32
+        },
+        "D": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0006044321964426031,
+            "base_R2_mse": 0.16143664279938807,
+            "gain_R2_R3": -0.0009106819080985928,
+            "squared_correction_d2": 0.00030624971165594406,
+            "with_share_R3_mse": 0.16234732470748667
+          },
+          "gain_R0_R1": 0.004174912755641497,
+          "gain_R0_R3": 0.01358496932328751,
+          "gain_R2_R3": -0.0009106819080985928,
+          "mse": {
+            "R0": 0.17593229403077418,
+            "R1": 0.17175738127513268,
+            "R2": 0.16143664279938807,
+            "R3": 0.16234732470748667,
+            "R4": 0.15937824158701064
+          },
+          "n": 35
+        }
+      },
+      "by_original_week": {
+        "1": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0008342109946315277,
+            "base_R2_mse": 0.1327981359587397,
+            "gain_R2_R3": -0.0013170693205840078,
+            "squared_correction_d2": 0.00048285832595248003,
+            "with_share_R3_mse": 0.13411520527932372
+          },
+          "gain_R0_R1": 0.026006067362502605,
+          "gain_R0_R3": 0.04278773865906538,
+          "gain_R2_R3": -0.0013170693205840078,
+          "mse": {
+            "R0": 0.1769029439383891,
+            "R1": 0.1508968765758865,
+            "R2": 0.1327981359587397,
+            "R3": 0.13411520527932372,
+            "R4": 0.13335816666253947
+          },
+          "n": 28
+        },
+        "2": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0015009289720445138,
+            "base_R2_mse": 0.12334025988116899,
+            "gain_R2_R3": -0.00204156767900511,
+            "squared_correction_d2": 0.0005406387069605979,
+            "with_share_R3_mse": 0.1253818275601741
+          },
+          "gain_R0_R1": -0.015048168453245678,
+          "gain_R0_R3": -0.008045083436457198,
+          "gain_R2_R3": -0.00204156767900511,
+          "mse": {
+            "R0": 0.1173367441237169,
+            "R1": 0.13238491257696258,
+            "R2": 0.12334025988116899,
+            "R3": 0.1253818275601741,
+            "R4": 0.12334650015345577
+          },
+          "n": 27
+        },
+        "3": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.003847796618080543,
+            "base_R2_mse": 0.1313996486112133,
+            "gain_R2_R3": -0.004705238172840742,
+            "squared_correction_d2": 0.0008574415547601875,
+            "with_share_R3_mse": 0.13610488678405405
+          },
+          "gain_R0_R1": -0.0010745566712978688,
+          "gain_R0_R3": -0.03342505522134566,
+          "gain_R2_R3": -0.004705238172840742,
+          "mse": {
+            "R0": 0.10267983156270839,
+            "R1": 0.10375438823400626,
+            "R2": 0.1313996486112133,
+            "R3": 0.13610488678405405,
+            "R4": 0.13219923745738504
+          },
+          "n": 27
+        },
+        "4": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0039711777049832855,
+            "base_R2_mse": 0.31611484534795936,
+            "gain_R2_R3": 0.00391492041264524,
+            "squared_correction_d2": 0.000056257292338047704,
+            "with_share_R3_mse": 0.3121999249353141
+          },
+          "gain_R0_R1": -0.025410193651974167,
+          "gain_R0_R3": 0.011690809392047419,
+          "gain_R2_R3": 0.00391492041264524,
+          "mse": {
+            "R0": 0.32389073432736154,
+            "R1": 0.3493009279793357,
+            "R2": 0.31611484534795936,
+            "R3": 0.3121999249353141,
+            "R4": 0.3024752566865146
+          },
+          "n": 23
+        }
+      },
+      "context": "linear_week",
+      "full_original_heldout_group_risks": [
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.002144121546359852,
+            "base_R2_mse": 0.053804061833380795,
+            "gain_R2_R3": -0.0035657549380719578,
+            "squared_correction_d2": 0.0014216333917121072,
+            "with_share_R3_mse": 0.05736981677145275
+          },
+          "fold": "1|1",
+          "mse": {
+            "R0": 0.07529041960790882,
+            "R1": 0.06347132664591225,
+            "R2": 0.053804061833380795,
+            "R3": 0.05736981677145275,
+            "R4": 0.06796265449811846
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 6,
+          "n_plant_with_visits_outside_train_rate_range": 2,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "1": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.003802470685169074,
+            "base_R2_mse": 0.15135590890224157,
+            "gain_R2_R3": 0.0036792904403701032,
+            "squared_correction_d2": 0.00012318024479895806,
+            "with_share_R3_mse": 0.14767661846187147
+          },
+          "fold": "1|2",
+          "mse": {
+            "R0": 0.2064010996329857,
+            "R1": 0.20478461594393876,
+            "R2": 0.15135590890224157,
+            "R3": 0.14767661846187147,
+            "R4": 0.13957378177328483
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 4,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "1": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0012340064377392818,
+            "base_R2_mse": 0.2145927110896851,
+            "gain_R2_R3": -0.0012435793762225478,
+            "squared_correction_d2": 0.000009572938483287774,
+            "with_share_R3_mse": 0.21583629046590766
+          },
+          "fold": "1|3",
+          "mse": {
+            "R0": 0.21844170246321845,
+            "R1": 0.1953792629640673,
+            "R2": 0.2145927110896851,
+            "R3": 0.21583629046590766,
+            "R4": 0.20502287543648903
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 6,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "1": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.004623496592013226,
+            "base_R2_mse": 0.14989275702832958,
+            "gain_R2_R3": -0.005398261799954757,
+            "squared_correction_d2": 0.0007747652079415413,
+            "with_share_R3_mse": 0.15529101882828433
+          },
+          "fold": "1|4",
+          "mse": {
+            "R0": 0.27919662714051346,
+            "R1": 0.2009465879909039,
+            "R2": 0.14989275702832958,
+            "R3": 0.15529101882828433,
+            "R4": 0.15723245422933757
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 3,
+          "n_plant_with_nonbombus_visit": 2,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "1": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.00016933159818879678,
+            "base_R2_mse": 0.1002873066089101,
+            "gain_R2_R3": 0.00009548695122305051,
+            "squared_correction_d2": 0.00007384464696576237,
+            "with_share_R3_mse": 0.10019181965768705
+          },
+          "fold": "1|5",
+          "mse": {
+            "R0": 0.12715017733010578,
+            "R1": 0.10722549779845518,
+            "R2": 0.1002873066089101,
+            "R3": 0.10019181965768705,
+            "R4": 0.1020140511550582
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 5,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "1": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.002651026531585196,
+            "base_R2_mse": 0.051020944398162446,
+            "gain_R2_R3": 0.0024542696263885402,
+            "squared_correction_d2": 0.0001967569051966488,
+            "with_share_R3_mse": 0.048566674771773906
+          },
+          "fold": "2|1",
+          "mse": {
+            "R0": 0.058394375677528365,
+            "R1": 0.0434061615918776,
+            "R2": 0.051020944398162446,
+            "R3": 0.048566674771773906,
+            "R4": 0.04655215041066797
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 1,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0076978534086000845,
+            "base_R2_mse": 0.13437649642079227,
+            "gain_R2_R3": -0.00837836527916097,
+            "squared_correction_d2": 0.0006805118705608459,
+            "with_share_R3_mse": 0.14275486169995324
+          },
+          "fold": "2|2",
+          "mse": {
+            "R0": 0.13165539445535226,
+            "R1": 0.1393303225438764,
+            "R2": 0.13437649642079227,
+            "R3": 0.14275486169995324,
+            "R4": 0.14672590972034538
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.004503675951301889,
+            "base_R2_mse": 0.15752241017465482,
+            "gain_R2_R3": -0.005811956777067612,
+            "squared_correction_d2": 0.0013082808257657188,
+            "with_share_R3_mse": 0.16333436695172243
+          },
+          "fold": "2|3",
+          "mse": {
+            "R0": 0.1826116355369559,
+            "R1": 0.18285147952827752,
+            "R2": 0.15752241017465482,
+            "R3": 0.16333436695172243,
+            "R4": 0.153550790904259
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 3,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.003452373655551065,
+            "base_R2_mse": 0.25741456955636577,
+            "gain_R2_R3": 0.0034204609504836503,
+            "squared_correction_d2": 0.00003191270506740654,
+            "with_share_R3_mse": 0.2539941086058821
+          },
+          "fold": "2|4",
+          "mse": {
+            "R0": 0.1879950466838863,
+            "R1": 0.27116494134442765,
+            "R2": 0.25741456955636577,
+            "R3": 0.2539941086058821,
+            "R4": 0.25144671068320346
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 2,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "2": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0004334185957057332,
+            "base_R2_mse": 0.007323201489247716,
+            "gain_R2_R3": 0.00012919042397443754,
+            "squared_correction_d2": 0.0003042281717312963,
+            "with_share_R3_mse": 0.007194011065273278
+          },
+          "fold": "2|5",
+          "mse": {
+            "R0": 0.01010855991588681,
+            "R1": 0.013689262492708224,
+            "R2": 0.007323201489247716,
+            "R3": 0.007194011065273278,
+            "R4": 0.007740198985264532
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 1,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.002231920274582351,
+            "base_R2_mse": 0.05195212183012845,
+            "gain_R2_R3": -0.002491896596640175,
+            "squared_correction_d2": 0.0002599763220578214,
+            "with_share_R3_mse": 0.054444018426768624
+          },
+          "fold": "3|1",
+          "mse": {
+            "R0": 0.050506800643646724,
+            "R1": 0.04697241044008602,
+            "R2": 0.05195212183012845,
+            "R3": 0.054444018426768624,
+            "R4": 0.05646183879861879
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 1,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.002455583359962947,
+            "base_R2_mse": 0.2967451142248532,
+            "gain_R2_R3": 0.0024485635336409795,
+            "squared_correction_d2": 0.000007019826321975765,
+            "with_share_R3_mse": 0.29429655069121224
+          },
+          "fold": "3|2",
+          "mse": {
+            "R0": 0.27496247362240267,
+            "R1": 0.2900354885150227,
+            "R2": 0.2967451142248532,
+            "R3": 0.29429655069121224,
+            "R4": 0.2882901671984729
+          },
+          "n": 4,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 3,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 101,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 4
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0004947812733008895,
+            "base_R2_mse": 0.08260241087147184,
+            "gain_R2_R3": 0.0004548177895535299,
+            "squared_correction_d2": 0.000039963483747353024,
+            "with_share_R3_mse": 0.08214759308191831
+          },
+          "fold": "3|3",
+          "mse": {
+            "R0": 0.053505645288336845,
+            "R1": 0.05449250348019516,
+            "R2": 0.08260241087147184,
+            "R3": 0.08214759308191831,
+            "R4": 0.08216390114784476
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 2,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0010454961358288622,
+            "base_R2_mse": 0.0529445875814927,
+            "gain_R2_R3": -0.0011353245323854275,
+            "squared_correction_d2": 0.00008982839655656502,
+            "with_share_R3_mse": 0.05407991211387813
+          },
+          "fold": "3|4",
+          "mse": {
+            "R0": 0.02167786890354732,
+            "R1": 0.018796733673934977,
+            "R2": 0.0529445875814927,
+            "R3": 0.05407991211387813,
+            "R4": 0.052796385292196525
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 4,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.01654149192999114,
+            "base_R2_mse": 0.21462790928915287,
+            "gain_R2_R3": -0.020048860226845183,
+            "squared_correction_d2": 0.00350736829685409,
+            "with_share_R3_mse": 0.23467676951599806
+          },
+          "fold": "3|5",
+          "mse": {
+            "R0": 0.16147841155566292,
+            "R1": 0.1611048421888113,
+            "R2": 0.21462790928915287,
+            "R3": 0.23467676951599806,
+            "R4": 0.22069130498702738
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 4,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0039711777049832855,
+            "base_R2_mse": 0.31611484534795936,
+            "gain_R2_R3": 0.00391492041264524,
+            "squared_correction_d2": 0.000056257292338047704,
+            "with_share_R3_mse": 0.3121999249353141
+          },
+          "fold": "4|ALL",
+          "mse": {
+            "R0": 0.32389073432736154,
+            "R1": 0.3493009279793357,
+            "R2": 0.31611484534795936,
+            "R3": 0.3121999249353141,
+            "R4": 0.3024752566865146
+          },
+          "n": 23,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 9,
+          "n_plant_with_nonbombus_visit": 2,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 82,
+          "original_heldout_water_codes": {
+            "A": 9,
+            "C": 6,
+            "D": 8
+          },
+          "original_heldout_week_counts": {
+            "4": 23
+          }
+        }
+      ],
+      "group_equal_R2_to_R3_gain": -0.001967312462379328,
+      "group_equal_model_mse": {
+        "R0": 0.14770418579908126,
+        "R1": 0.1464345228201144,
+        "R2": 0.1432860847904268,
+        "R3": 0.14525339725280612,
+        "R4": 0.14254377699416895
+      },
+      "n_groups_R3_better_than_R2": 8,
+      "n_original_heldout_groups": 16,
+      "n_original_plant_predictions": 105,
+      "n_weeks_R3_better_than_R2": 1,
+      "plant_weighted_R0_to_R3_gain": 0.003307157663907101,
+      "plant_weighted_R2_to_R3_gain": -0.0012285574236699792,
+      "plant_weighted_model_mse": {
+        "R0": 0.17469730346035897,
+        "R1": 0.17747423818614957,
+        "R2": 0.1701615883727819,
+        "R3": 0.17139014579645187,
+        "R4": 0.16753042367460613
+      },
+      "policy": "safe16",
+      "week_equal_R0_to_R3_gain": 0.0032521023483274847,
+      "week_equal_R2_to_R3_gain": -0.001037238689946124,
+      "week_equal_model_mse": {
+        "R0": 0.18020256348804398,
+        "R1": 0.18408427634154778,
+        "R2": 0.17591322244977037,
+        "R3": 0.1769504611397165,
+        "R4": 0.17284479023997373
+      }
+    },
+    "safe16__linear_week_vwc": {
+      "by_original_water_code": {
+        "A": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.000345111434390075,
+            "base_R2_mse": 0.23342797553661612,
+            "gain_R2_R3": 0.00022342210142822783,
+            "squared_correction_d2": 0.00012168933296186903,
+            "with_share_R3_mse": 0.2332045534351879
+          },
+          "gain_R0_R1": -0.003748556081325266,
+          "gain_R0_R3": -0.01264073790347453,
+          "gain_R2_R3": 0.00022342210142822783,
+          "mse": {
+            "R0": 0.22056381553171336,
+            "R1": 0.22431237161303863,
+            "R2": 0.23342797553661612,
+            "R3": 0.2332045534351879,
+            "R4": 0.22710491267614405
+          },
+          "n": 38
+        },
+        "C": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.004396114743160583,
+            "base_R2_mse": 0.08498504869786842,
+            "gain_R2_R3": -0.004869529554333826,
+            "squared_correction_d2": 0.0004734148111732498,
+            "with_share_R3_mse": 0.08985457825220225
+          },
+          "gain_R0_R1": -0.001924890740377258,
+          "gain_R0_R3": 0.00889202134474637,
+          "gain_R2_R3": -0.004869529554333826,
+          "mse": {
+            "R0": 0.09874659959694862,
+            "R1": 0.10067149033732588,
+            "R2": 0.08498504869786842,
+            "R3": 0.08985457825220225,
+            "R4": 0.08728674902399128
+          },
+          "n": 32
+        },
+        "D": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.001747952182210094,
+            "base_R2_mse": 0.18088254983898916,
+            "gain_R2_R3": -0.0018754514842396763,
+            "squared_correction_d2": 0.00012749930202952413,
+            "with_share_R3_mse": 0.18275800132322884
+          },
+          "gain_R0_R1": 0.003399634699786297,
+          "gain_R0_R3": 0.015355921394351602,
+          "gain_R2_R3": -0.0018754514842396763,
+          "mse": {
+            "R0": 0.19811392271758044,
+            "R1": 0.19471428801779414,
+            "R2": 0.18088254983898916,
+            "R3": 0.18275800132322884,
+            "R4": 0.17881096302415012
+          },
+          "n": 35
+        }
+      },
+      "by_original_week": {
+        "1": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.003383108949353304,
+            "base_R2_mse": 0.15152771639765733,
+            "gain_R2_R3": -0.0036254218715004727,
+            "squared_correction_d2": 0.00024231292214719962,
+            "with_share_R3_mse": 0.1551531382691578
+          },
+          "gain_R0_R1": 0.02827246926255092,
+          "gain_R0_R3": 0.04051029981052695,
+          "gain_R2_R3": -0.0036254218715004727,
+          "mse": {
+            "R0": 0.19566343807968475,
+            "R1": 0.16739096881713383,
+            "R2": 0.15152771639765733,
+            "R3": 0.1551531382691578,
+            "R4": 0.15233520676707415
+          },
+          "n": 28
+        },
+        "2": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0020167596857687746,
+            "base_R2_mse": 0.13030478507267945,
+            "gain_R2_R3": -0.0022511194981182925,
+            "squared_correction_d2": 0.00023435981234954425,
+            "with_share_R3_mse": 0.13255590457079774
+          },
+          "gain_R0_R1": -0.009043581507995613,
+          "gain_R0_R3": -0.0011595311820450649,
+          "gain_R2_R3": -0.0022511194981182925,
+          "mse": {
+            "R0": 0.13139637338875268,
+            "R1": 0.1404399548967483,
+            "R2": 0.13030478507267945,
+            "R3": 0.13255590457079774,
+            "R4": 0.1307665771454162
+          },
+          "n": 27
+        },
+        "3": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0028609335792621846,
+            "base_R2_mse": 0.12752474115518378,
+            "gain_R2_R3": -0.003261580807294301,
+            "squared_correction_d2": 0.0004006472280320876,
+            "with_share_R3_mse": 0.13078632196247808
+          },
+          "gain_R0_R1": -0.0021094138849896554,
+          "gain_R0_R3": -0.031527226886272366,
+          "gain_R2_R3": -0.003261580807294301,
+          "mse": {
+            "R0": 0.09925909507620571,
+            "R1": 0.10136850896119537,
+            "R2": 0.12752474115518378,
+            "R3": 0.13078632196247808,
+            "R4": 0.12779561417640498
+          },
+          "n": 27
+        },
+        "4": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0016384784820025768,
+            "base_R2_mse": 0.29202176546961345,
+            "gain_R2_R3": 0.0016251744702329152,
+            "squared_correction_d2": 0.000013304011769682976,
+            "with_share_R3_mse": 0.29039659099938053
+          },
+          "gain_R0_R1": -0.02502402974046697,
+          "gain_R0_R3": 0.0039090419413901345,
+          "gain_R2_R3": 0.0016251744702329152,
+          "mse": {
+            "R0": 0.29430563294077067,
+            "R1": 0.31932966268123764,
+            "R2": 0.29202176546961345,
+            "R3": 0.29039659099938053,
+            "R4": 0.27978180004953035
+          },
+          "n": 23
+        }
+      },
+      "context": "linear_week_vwc",
+      "full_original_heldout_group_risks": [
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0019327048849040317,
+            "base_R2_mse": 0.06045964849810976,
+            "gain_R2_R3": -0.0024446015684917513,
+            "squared_correction_d2": 0.000511896683587718,
+            "with_share_R3_mse": 0.06290425006660151
+          },
+          "fold": "1|1",
+          "mse": {
+            "R0": 0.08181710403625338,
+            "R1": 0.072691676517829,
+            "R2": 0.06045964849810976,
+            "R3": 0.06290425006660151,
+            "R4": 0.06998954671331126
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 6,
+          "n_plant_with_visits_outside_train_rate_range": 2,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "1": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.00633568187802182,
+            "base_R2_mse": 0.24871409652934395,
+            "gain_R2_R3": -0.006451259567862022,
+            "squared_correction_d2": 0.00011557768984026004,
+            "with_share_R3_mse": 0.255165356097206
+          },
+          "fold": "1|2",
+          "mse": {
+            "R0": 0.31632673907239583,
+            "R1": 0.3089600704869332,
+            "R2": 0.24871409652934395,
+            "R3": 0.255165356097206,
+            "R4": 0.23858141379635628
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 4,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "1": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.004219506966531668,
+            "base_R2_mse": 0.1931576001222103,
+            "gain_R2_R3": -0.004409903801086912,
+            "squared_correction_d2": 0.00019039683455519577,
+            "with_share_R3_mse": 0.19756750392329722
+          },
+          "fold": "1|3",
+          "mse": {
+            "R0": 0.202532026014522,
+            "R1": 0.1731505295341951,
+            "R2": 0.1931576001222103,
+            "R3": 0.19756750392329722,
+            "R4": 0.1847658306514625
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 6,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "1": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.005921920725816869,
+            "base_R2_mse": 0.1546501168191902,
+            "gain_R2_R3": -0.006309382025097038,
+            "squared_correction_d2": 0.00038746129928015493,
+            "with_share_R3_mse": 0.16095949884428723
+          },
+          "fold": "1|4",
+          "mse": {
+            "R0": 0.27081097810119087,
+            "R1": 0.19377088248719493,
+            "R2": 0.1546501168191902,
+            "R3": 0.16095949884428723,
+            "R4": 0.16909975588010417
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 3,
+          "n_plant_with_nonbombus_visit": 2,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "1": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0005790389243191924,
+            "base_R2_mse": 0.11737525011163562,
+            "gain_R2_R3": 0.0005697379633755051,
+            "squared_correction_d2": 0.000009300960943672207,
+            "with_share_R3_mse": 0.11680551214826011
+          },
+          "fold": "1|5",
+          "mse": {
+            "R0": 0.139465483343098,
+            "R1": 0.11637318761616043,
+            "R2": 0.11737525011163562,
+            "R3": 0.11680551214826011,
+            "R4": 0.11640794615118849
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 5,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "1": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0006473027132341033,
+            "base_R2_mse": 0.12859195193889472,
+            "gain_R2_R3": 0.000631782103081846,
+            "squared_correction_d2": 0.00001552061015224346,
+            "with_share_R3_mse": 0.12796016983581288
+          },
+          "fold": "2|1",
+          "mse": {
+            "R0": 0.1530913132188567,
+            "R1": 0.12275138471051703,
+            "R2": 0.12859195193889472,
+            "R3": 0.12796016983581288,
+            "R4": 0.12719928527426436
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 1,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.003764398991312774,
+            "base_R2_mse": 0.12883242879390455,
+            "gain_R2_R3": -0.0040152105786208925,
+            "squared_correction_d2": 0.0002508115873081228,
+            "with_share_R3_mse": 0.13284763937252544
+          },
+          "fold": "2|2",
+          "mse": {
+            "R0": 0.12601050511001236,
+            "R1": 0.13567338083184832,
+            "R2": 0.12883242879390455,
+            "R3": 0.13284763937252544,
+            "R4": 0.13787670474572675
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.006389204037819951,
+            "base_R2_mse": 0.15898850001967055,
+            "gain_R2_R3": -0.007130208779090791,
+            "squared_correction_d2": 0.0007410047412708427,
+            "with_share_R3_mse": 0.16611870879876134
+          },
+          "fold": "2|3",
+          "mse": {
+            "R0": 0.17543410042943633,
+            "R1": 0.1812123237213609,
+            "R2": 0.15898850001967055,
+            "R3": 0.16611870879876134,
+            "R4": 0.15729283773098593
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 6,
+          "n_plant_with_nonbombus_visit": 3,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0003891394446526866,
+            "base_R2_mse": 0.2193083248554903,
+            "gain_R2_R3": 0.0003886213009988704,
+            "squared_correction_d2": 5.181436538138489e-7,
+            "with_share_R3_mse": 0.21891970355449142
+          },
+          "fold": "2|4",
+          "mse": {
+            "R0": 0.17380002072167255,
+            "R1": 0.2370226980857467,
+            "R2": 0.2193083248554903,
+            "R3": 0.21891970355449142,
+            "R4": 0.21416935505124807
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 2,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 1
+          },
+          "original_heldout_week_counts": {
+            "2": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.00025737917392109645,
+            "base_R2_mse": 0.010360448021793749,
+            "gain_R2_R3": 0.0001980545353343719,
+            "squared_correction_d2": 0.000059324638586723156,
+            "with_share_R3_mse": 0.010162393486459377
+          },
+          "fold": "2|5",
+          "mse": {
+            "R0": 0.020915555711396982,
+            "R1": 0.018338828182326083,
+            "R2": 0.010360448021793749,
+            "R3": 0.010162393486459377,
+            "R4": 0.010567425287679897
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 1,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "2": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.00014943167975708314,
+            "base_R2_mse": 0.0412659907076763,
+            "gain_R2_R3": -0.0002050032694476539,
+            "squared_correction_d2": 0.00005557158969057103,
+            "with_share_R3_mse": 0.041470993977123956
+          },
+          "fold": "3|1",
+          "mse": {
+            "R0": 0.04650678641617234,
+            "R1": 0.03860932818809626,
+            "R2": 0.0412659907076763,
+            "R3": 0.041470993977123956,
+            "R4": 0.04196552647328093
+          },
+          "n": 5,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 5,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 100,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 1,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 5
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0016331392064787124,
+            "base_R2_mse": 0.2058743620427944,
+            "gain_R2_R3": -0.0016376840874813559,
+            "squared_correction_d2": 0.000004544881002637413,
+            "with_share_R3_mse": 0.20751204613027577
+          },
+          "fold": "3|2",
+          "mse": {
+            "R0": 0.17732272641608277,
+            "R1": 0.18966713260229234,
+            "R2": 0.2058743620427944,
+            "R3": 0.20751204613027577,
+            "R4": 0.19928936296991362
+          },
+          "n": 4,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 3,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 101,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 4
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0004078393459886707,
+            "base_R2_mse": 0.1299793703532636,
+            "gain_R2_R3": 0.00040166281866807485,
+            "squared_correction_d2": 0.000006176527320614502,
+            "with_share_R3_mse": 0.12957770753459552
+          },
+          "fold": "3|3",
+          "mse": {
+            "R0": 0.10227856352266383,
+            "R1": 0.10493042162275619,
+            "R2": 0.1299793703532636,
+            "R3": 0.12957770753459552,
+            "R4": 0.12930294873321801
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 2,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0004945654472020794,
+            "base_R2_mse": 0.05381975874911768,
+            "gain_R2_R3": -0.0005180001083198646,
+            "squared_correction_d2": 0.0000234346611177827,
+            "with_share_R3_mse": 0.054337758857437544
+          },
+          "fold": "3|4",
+          "mse": {
+            "R0": 0.019429898398050458,
+            "R1": 0.022496359029608063,
+            "R2": 0.05381975874911768,
+            "R3": 0.054337758857437544,
+            "R4": 0.054168754183270294
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 4,
+          "n_plant_with_nonbombus_visit": 0,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.011574189134683046,
+            "base_R2_mse": 0.21842430581101926,
+            "gain_R2_R3": -0.013298150893645055,
+            "squared_correction_d2": 0.001723961758962096,
+            "with_share_R3_mse": 0.23172245670466432
+          },
+          "fold": "3|5",
+          "mse": {
+            "R0": 0.16798665963134604,
+            "R1": 0.17011231444807315,
+            "R2": 0.21842430581101926,
+            "R3": 0.23172245670466432,
+            "R4": 0.22377771350299094
+          },
+          "n": 6,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 4,
+          "n_plant_with_nonbombus_visit": 1,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 99,
+          "original_heldout_water_codes": {
+            "A": 2,
+            "C": 2,
+            "D": 2
+          },
+          "original_heldout_week_counts": {
+            "3": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0016384784820025768,
+            "base_R2_mse": 0.29202176546961345,
+            "gain_R2_R3": 0.0016251744702329152,
+            "squared_correction_d2": 0.000013304011769682976,
+            "with_share_R3_mse": 0.29039659099938053
+          },
+          "fold": "4|ALL",
+          "mse": {
+            "R0": 0.29430563294077067,
+            "R1": 0.31932966268123764,
+            "R2": 0.29202176546961345,
+            "R3": 0.29039659099938053,
+            "R4": 0.27978180004953035
+          },
+          "n": 23,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 9,
+          "n_plant_with_nonbombus_visit": 2,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 82,
+          "original_heldout_water_codes": {
+            "A": 9,
+            "C": 6,
+            "D": 8
+          },
+          "original_heldout_week_counts": {
+            "4": 23
+          }
+        }
+      ],
+      "group_equal_R2_to_R3_gain": -0.002662773217965736,
+      "group_equal_model_mse": {
+        "R0": 0.15425213081774505,
+        "R1": 0.15031813629663596,
+        "R2": 0.14761399492773303,
+        "R3": 0.15027676814569876,
+        "R4": 0.14713976294965825
+      },
+      "n_groups_R3_better_than_R2": 6,
+      "n_original_heldout_groups": 16,
+      "n_original_plant_predictions": 105,
+      "n_weeks_R3_better_than_R2": 1,
+      "plant_weighted_R0_to_R3_gain": 0.003253846585734854,
+      "plant_weighted_R2_to_R3_gain": -0.0020283400745980673,
+      "plant_weighted_model_mse": {
+        "R0": 0.1759552711659312,
+        "R1": 0.1767653132639304,
+        "R2": 0.1706730845055983,
+        "R3": 0.17270142458019636,
+        "R4": 0.16839567958387092
+      },
+      "policy": "safe16",
+      "week_equal_R0_to_R3_gain": 0.00293314592089991,
+      "week_equal_R2_to_R3_gain": -0.0018782369266700516,
+      "week_equal_model_mse": {
+        "R0": 0.18015613487135346,
+        "R1": 0.18213227383907876,
+        "R2": 0.1753447520237835,
+        "R3": 0.17722298895045355,
+        "R4": 0.17266979953460643
+      }
+    },
+    "water3__linear_week": {
+      "by_original_water_code": {
+        "A": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.011775497767854576,
+            "base_R2_mse": 0.2553489187155944,
+            "gain_R2_R3": -0.01294979760310283,
+            "squared_correction_d2": 0.0011742998352483006,
+            "with_share_R3_mse": 0.26829871631869723
+          },
+          "gain_R0_R1": 0.016504035852539706,
+          "gain_R0_R3": -0.0180710937666837,
+          "gain_R2_R3": -0.01294979760310283,
+          "mse": {
+            "R0": 0.25022762255201353,
+            "R1": 0.23372358669947382,
+            "R2": 0.2553489187155944,
+            "R3": 0.26829871631869723,
+            "R4": 0.2622678429895234
+          },
+          "n": 38
+        },
+        "C": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.00178718337395227,
+            "base_R2_mse": 0.0774468846854565,
+            "gain_R2_R3": -0.010508686426795588,
+            "squared_correction_d2": 0.008721503052843298,
+            "with_share_R3_mse": 0.08795557111225209
+          },
+          "gain_R0_R1": 0.01109980865633041,
+          "gain_R0_R3": 0.013992154540471535,
+          "gain_R2_R3": -0.010508686426795588,
+          "mse": {
+            "R0": 0.10194772565272363,
+            "R1": 0.09084791699639322,
+            "R2": 0.0774468846854565,
+            "R3": 0.08795557111225209,
+            "R4": 0.08598666827846971
+          },
+          "n": 32
+        },
+        "D": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0004502287007059238,
+            "base_R2_mse": 0.12392510393301721,
+            "gain_R2_R3": -0.0019453061816700062,
+            "squared_correction_d2": 0.001495077480964077,
+            "with_share_R3_mse": 0.12587041011468722
+          },
+          "gain_R0_R1": 0.013565531029425398,
+          "gain_R0_R3": 0.022612286165482914,
+          "gain_R2_R3": -0.0019453061816700062,
+          "mse": {
+            "R0": 0.14848269628017013,
+            "R1": 0.13491716525074474,
+            "R2": 0.12392510393301721,
+            "R3": 0.12587041011468722,
+            "R4": 0.12713642504581588
+          },
+          "n": 35
+        }
+      },
+      "by_original_week": {
+        "1": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0027260448793452715,
+            "base_R2_mse": 0.13032554706324767,
+            "gain_R2_R3": -0.003531062204631008,
+            "squared_correction_d2": 0.006257107083976261,
+            "with_share_R3_mse": 0.13385660926787868
+          },
+          "gain_R0_R1": 0.041497269057162806,
+          "gain_R0_R3": 0.04694314680409331,
+          "gain_R2_R3": -0.003531062204631008,
+          "mse": {
+            "R0": 0.180799756071972,
+            "R1": 0.13930248701480918,
+            "R2": 0.13032554706324767,
+            "R3": 0.13385660926787868,
+            "R4": 0.13621477805695648
+          },
+          "n": 28
+        },
+        "2": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.01185203121105967,
+            "base_R2_mse": 0.14218067395383063,
+            "gain_R2_R3": -0.014727893471223635,
+            "squared_correction_d2": 0.0028758622601639566,
+            "with_share_R3_mse": 0.15690856742505427
+          },
+          "gain_R0_R1": -0.005726936722811993,
+          "gain_R0_R3": -0.028489876091903232,
+          "gain_R2_R3": -0.014727893471223635,
+          "mse": {
+            "R0": 0.12841869133315104,
+            "R1": 0.13414562805596303,
+            "R2": 0.14218067395383063,
+            "R3": 0.15690856742505427,
+            "R4": 0.15300783749073588
+          },
+          "n": 27
+        },
+        "3": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.015287978550746739,
+            "base_R2_mse": 0.1450117213232173,
+            "gain_R2_R3": -0.019242253455562824,
+            "squared_correction_d2": 0.0039542749048161,
+            "with_share_R3_mse": 0.16425397477878012
+          },
+          "gain_R0_R1": 0.003363711298623062,
+          "gain_R0_R3": -0.05002202920948,
+          "gain_R2_R3": -0.019242253455562824,
+          "mse": {
+            "R0": 0.11423194556930012,
+            "R1": 0.11086823427067706,
+            "R2": 0.1450117213232173,
+            "R3": 0.16425397477878012,
+            "R4": 0.15514632635198583
+          },
+          "n": 27
+        },
+        "4": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0059145312729326745,
+            "base_R2_mse": 0.22241860297963326,
+            "gain_R2_R3": 0.005200335557351415,
+            "squared_correction_d2": 0.000714195715581162,
+            "with_share_R3_mse": 0.21721826742228184
+          },
+          "gain_R0_R1": 0.015609755577457252,
+          "gain_R0_R3": 0.05903872741633687,
+          "gain_R2_R3": 0.005200335557351415,
+          "mse": {
+            "R0": 0.2762569948386187,
+            "R1": 0.26064723926116146,
+            "R2": 0.22241860297963326,
+            "R3": 0.21721826742228184,
+            "R4": 0.2188413080768786
+          },
+          "n": 23
+        }
+      },
+      "context": "linear_week",
+      "full_original_heldout_group_risks": [
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.011775497767854576,
+            "base_R2_mse": 0.2553489187155944,
+            "gain_R2_R3": -0.01294979760310283,
+            "squared_correction_d2": 0.0011742998352483006,
+            "with_share_R3_mse": 0.26829871631869723
+          },
+          "fold": "water|A",
+          "mse": {
+            "R0": 0.25022762255201353,
+            "R1": 0.23372358669947382,
+            "R2": 0.2553489187155944,
+            "R3": 0.26829871631869723,
+            "R4": 0.2622678429895234
+          },
+          "n": 38,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 28,
+          "n_plant_with_nonbombus_visit": 11,
+          "n_plant_with_visits_outside_train_rate_range": 1,
+          "n_train": 67,
+          "original_heldout_water_codes": {
+            "A": 38
+          },
+          "original_heldout_week_counts": {
+            "1": 10,
+            "2": 9,
+            "3": 10,
+            "4": 9
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.00178718337395227,
+            "base_R2_mse": 0.0774468846854565,
+            "gain_R2_R3": -0.010508686426795588,
+            "squared_correction_d2": 0.008721503052843298,
+            "with_share_R3_mse": 0.08795557111225209
+          },
+          "fold": "water|C",
+          "mse": {
+            "R0": 0.10194772565272363,
+            "R1": 0.09084791699639322,
+            "R2": 0.0774468846854565,
+            "R3": 0.08795557111225209,
+            "R4": 0.08598666827846971
+          },
+          "n": 32,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 24,
+          "n_plant_with_nonbombus_visit": 11,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 73,
+          "original_heldout_water_codes": {
+            "C": 32
+          },
+          "original_heldout_week_counts": {
+            "1": 10,
+            "2": 9,
+            "3": 7,
+            "4": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0004502287007059238,
+            "base_R2_mse": 0.12392510393301721,
+            "gain_R2_R3": -0.0019453061816700062,
+            "squared_correction_d2": 0.001495077480964077,
+            "with_share_R3_mse": 0.12587041011468722
+          },
+          "fold": "water|D",
+          "mse": {
+            "R0": 0.14848269628017013,
+            "R1": 0.13491716525074474,
+            "R2": 0.12392510393301721,
+            "R3": 0.12587041011468722,
+            "R4": 0.12713642504581588
+          },
+          "n": 35,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 24,
+          "n_plant_with_nonbombus_visit": 10,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 70,
+          "original_heldout_water_codes": {
+            "D": 35
+          },
+          "original_heldout_week_counts": {
+            "1": 8,
+            "2": 9,
+            "3": 10,
+            "4": 8
+          }
+        }
+      ],
+      "group_equal_R2_to_R3_gain": -0.008467930070522822,
+      "group_equal_model_mse": {
+        "R0": 0.16688601482830245,
+        "R1": 0.1531628896488706,
+        "R2": 0.15224030244468936,
+        "R3": 0.16070823251521218,
+        "R4": 0.15846364543793634
+      },
+      "n_groups_R3_better_than_R2": 0,
+      "n_original_heldout_groups": 3,
+      "n_original_plant_predictions": 105,
+      "n_weeks_R3_better_than_R2": 1,
+      "plant_weighted_R0_to_R3_gain": 0.00526168950431441,
+      "plant_weighted_R2_to_R3_gain": -0.008537676104131559,
+      "plant_weighted_model_mse": {
+        "R0": 0.1711225833111393,
+        "R1": 0.15724505164038718,
+        "R2": 0.15732321770269334,
+        "R3": 0.1658608938068249,
+        "R4": 0.1635002504296807
+      },
+      "policy": "water3",
+      "week_equal_R0_to_R3_gain": 0.00686749222976174,
+      "week_equal_R2_to_R3_gain": -0.00807521839351652,
+      "week_equal_model_mse": {
+        "R0": 0.17492684695326047,
+        "R1": 0.16124089715065268,
+        "R2": 0.1599841363299822,
+        "R3": 0.16805935472349873,
+        "R4": 0.1658025624941392
+      }
+    },
+    "water3__linear_week_vwc": {
+      "by_original_water_code": {
+        "A": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.01202434669468373,
+            "base_R2_mse": 0.23527902126062392,
+            "gain_R2_R3": -0.013279852400288228,
+            "squared_correction_d2": 0.0012555057056045534,
+            "with_share_R3_mse": 0.24855887366091214
+          },
+          "gain_R0_R1": 0.00792834397985634,
+          "gain_R0_R3": -0.03847334208086067,
+          "gain_R2_R3": -0.013279852400288228,
+          "mse": {
+            "R0": 0.21008553158005147,
+            "R1": 0.20215718760019513,
+            "R2": 0.23527902126062392,
+            "R3": 0.24855887366091214,
+            "R4": 0.24339079575474473
+          },
+          "n": 38
+        },
+        "C": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.005784212406058745,
+            "base_R2_mse": 0.06504112892824522,
+            "gain_R2_R3": -0.010511815102884722,
+            "squared_correction_d2": 0.004727602696825982,
+            "with_share_R3_mse": 0.07555294403112994
+          },
+          "gain_R0_R1": 0.005669428786869393,
+          "gain_R0_R3": 0.007041394515805932,
+          "gain_R2_R3": -0.010511815102884722,
+          "mse": {
+            "R0": 0.08259433854693587,
+            "R1": 0.07692490976006648,
+            "R2": 0.06504112892824522,
+            "R3": 0.07555294403112994,
+            "R4": 0.07470432102748592
+          },
+          "n": 32
+        },
+        "D": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0004074120082428366,
+            "base_R2_mse": 0.13426413008776603,
+            "gain_R2_R3": 0.0003055469652162579,
+            "squared_correction_d2": 0.00010186504302658519,
+            "with_share_R3_mse": 0.13395858312254977
+          },
+          "gain_R0_R1": 0.011721050217637419,
+          "gain_R0_R3": 0.02402031609474417,
+          "gain_R2_R3": 0.0003055469652162579,
+          "mse": {
+            "R0": 0.15797889921729394,
+            "R1": 0.14625784899965652,
+            "R2": 0.13426413008776603,
+            "R3": 0.13395858312254977,
+            "R4": 0.13381244972325654
+          },
+          "n": 35
+        }
+      },
+      "by_original_week": {
+        "1": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0007244349090061821,
+            "base_R2_mse": 0.13987980211955117,
+            "gain_R2_R3": -0.0041776409117388336,
+            "squared_correction_d2": 0.0034532060027326903,
+            "with_share_R3_mse": 0.14405744303129
+          },
+          "gain_R0_R1": 0.033665372614293726,
+          "gain_R0_R3": 0.03735266860113756,
+          "gain_R2_R3": -0.0041776409117388336,
+          "mse": {
+            "R0": 0.18141011163242757,
+            "R1": 0.14774473901813384,
+            "R2": 0.13987980211955117,
+            "R3": 0.14405744303129,
+            "R4": 0.1434568695743957
+          },
+          "n": 28
+        },
+        "2": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.009584307165496896,
+            "base_R2_mse": 0.14866144691454405,
+            "gain_R2_R3": -0.011016712202174733,
+            "squared_correction_d2": 0.0014324050366778087,
+            "with_share_R3_mse": 0.1596781591167188
+          },
+          "gain_R0_R1": -0.008710313423371613,
+          "gain_R0_R3": -0.027571958518249756,
+          "gain_R2_R3": -0.011016712202174733,
+          "mse": {
+            "R0": 0.13210620059846903,
+            "R1": 0.14081651402184064,
+            "R2": 0.14866144691454405,
+            "R3": 0.1596781591167188,
+            "R4": 0.15581406739332612
+          },
+          "n": 27
+        },
+        "3": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.013740907110114957,
+            "base_R2_mse": 0.1326643346188524,
+            "gain_R2_R3": -0.01605477352930243,
+            "squared_correction_d2": 0.0023138664191874755,
+            "with_share_R3_mse": 0.14871910814815484
+          },
+          "gain_R0_R1": -0.0006856696850389143,
+          "gain_R0_R3": -0.04666146935855821,
+          "gain_R2_R3": -0.01605477352930243,
+          "mse": {
+            "R0": 0.10205763878959663,
+            "R1": 0.10274330847463554,
+            "R2": 0.1326643346188524,
+            "R3": 0.14871910814815484,
+            "R4": 0.14224366458315316
+          },
+          "n": 27
+        },
+        "4": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0009697570343622152,
+            "base_R2_mse": 0.18298838808392306,
+            "gain_R2_R3": 0.0007645969372988559,
+            "squared_correction_d2": 0.000205160097063344,
+            "with_share_R3_mse": 0.1822237911466242
+          },
+          "gain_R0_R1": 0.008869420032979747,
+          "gain_R0_R3": 0.024455500895264798,
+          "gain_R2_R3": 0.0007645969372988559,
+          "mse": {
+            "R0": 0.206679292041889,
+            "R1": 0.19780987200890926,
+            "R2": 0.18298838808392306,
+            "R3": 0.1822237911466242,
+            "R4": 0.18515100610546997
+          },
+          "n": 23
+        }
+      },
+      "context": "linear_week_vwc",
+      "full_original_heldout_group_risks": [
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.01202434669468373,
+            "base_R2_mse": 0.23527902126062392,
+            "gain_R2_R3": -0.013279852400288228,
+            "squared_correction_d2": 0.0012555057056045534,
+            "with_share_R3_mse": 0.24855887366091214
+          },
+          "fold": "water|A",
+          "mse": {
+            "R0": 0.21008553158005147,
+            "R1": 0.20215718760019513,
+            "R2": 0.23527902126062392,
+            "R3": 0.24855887366091214,
+            "R4": 0.24339079575474473
+          },
+          "n": 38,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 28,
+          "n_plant_with_nonbombus_visit": 11,
+          "n_plant_with_visits_outside_train_rate_range": 1,
+          "n_train": 67,
+          "original_heldout_water_codes": {
+            "A": 38
+          },
+          "original_heldout_week_counts": {
+            "1": 10,
+            "2": 9,
+            "3": 10,
+            "4": 9
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.005784212406058745,
+            "base_R2_mse": 0.06504112892824522,
+            "gain_R2_R3": -0.010511815102884722,
+            "squared_correction_d2": 0.004727602696825982,
+            "with_share_R3_mse": 0.07555294403112994
+          },
+          "fold": "water|C",
+          "mse": {
+            "R0": 0.08259433854693587,
+            "R1": 0.07692490976006648,
+            "R2": 0.06504112892824522,
+            "R3": 0.07555294403112994,
+            "R4": 0.07470432102748592
+          },
+          "n": 32,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 24,
+          "n_plant_with_nonbombus_visit": 11,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 73,
+          "original_heldout_water_codes": {
+            "C": 32
+          },
+          "original_heldout_week_counts": {
+            "1": 10,
+            "2": 9,
+            "3": 7,
+            "4": 6
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0004074120082428366,
+            "base_R2_mse": 0.13426413008776603,
+            "gain_R2_R3": 0.0003055469652162579,
+            "squared_correction_d2": 0.00010186504302658519,
+            "with_share_R3_mse": 0.13395858312254977
+          },
+          "fold": "water|D",
+          "mse": {
+            "R0": 0.15797889921729394,
+            "R1": 0.14625784899965652,
+            "R2": 0.13426413008776603,
+            "R3": 0.13395858312254977,
+            "R4": 0.13381244972325654
+          },
+          "n": 35,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 24,
+          "n_plant_with_nonbombus_visit": 10,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 70,
+          "original_heldout_water_codes": {
+            "D": 35
+          },
+          "original_heldout_week_counts": {
+            "1": 8,
+            "2": 9,
+            "3": 10,
+            "4": 8
+          }
+        }
+      ],
+      "group_equal_R2_to_R3_gain": -0.007828706845985578,
+      "group_equal_model_mse": {
+        "R0": 0.1502195897814271,
+        "R1": 0.1417799821199727,
+        "R2": 0.1448614267588784,
+        "R3": 0.15269013360486397,
+        "R4": 0.1506358555018291
+      },
+      "n_groups_R3_better_than_R2": 1,
+      "n_original_heldout_groups": 3,
+      "n_original_plant_predictions": 105,
+      "n_weeks_R3_better_than_R2": 1,
+      "plant_weighted_R0_to_R3_gain": -0.0037709648690558983,
+      "plant_weighted_R2_to_R3_gain": -0.007907793625911375,
+      "plant_weighted_model_mse": {
+        "R0": 0.15386219529665895,
+        "R1": 0.14535804720111925,
+        "R2": 0.14972536653980348,
+        "R3": 0.15763316016571485,
+        "R4": 0.15545546906546504
+      },
+      "policy": "water3",
+      "week_equal_R0_to_R3_gain": -0.0031063145951014115,
+      "week_equal_R2_to_R3_gain": -0.007621132426479271,
+      "week_equal_model_mse": {
+        "R0": 0.15556331076559554,
+        "R1": 0.1472786083808798,
+        "R2": 0.15104849293421768,
+        "R3": 0.15866962536069695,
+        "R4": 0.15666640191408623
+      }
+    },
+    "week4__linear_week": {
+      "by_original_water_code": {
+        "A": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0004914215114245979,
+            "base_R2_mse": 0.3237104355479062,
+            "gain_R2_R3": -0.0009293069360515882,
+            "squared_correction_d2": 0.0004378854246269365,
+            "with_share_R3_mse": 0.32463974248395777
+          },
+          "gain_R0_R1": -0.1279550673799509,
+          "gain_R0_R3": -0.08700436508836759,
+          "gain_R2_R3": -0.0009293069360515882,
+          "mse": {
+            "R0": 0.23763537739559018,
+            "R1": 0.3655904447755411,
+            "R2": 0.3237104355479062,
+            "R3": 0.32463974248395777,
+            "R4": 0.3339198699209816
+          },
+          "n": 38
+        },
+        "C": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.0133498234003884,
+            "base_R2_mse": 0.17444082006321482,
+            "gain_R2_R3": -0.014523991146035753,
+            "squared_correction_d2": 0.001174167745647384,
+            "with_share_R3_mse": 0.18896481120925057
+          },
+          "gain_R0_R1": -0.09654220432625898,
+          "gain_R0_R3": -0.05655314550933063,
+          "gain_R2_R3": -0.014523991146035753,
+          "mse": {
+            "R0": 0.13241166569991994,
+            "R1": 0.22895387002617892,
+            "R2": 0.17444082006321482,
+            "R3": 0.18896481120925057,
+            "R4": 0.2037419519961969
+          },
+          "n": 32
+        },
+        "D": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.004198730854269901,
+            "base_R2_mse": 0.21589787526635024,
+            "gain_R2_R3": -0.004643582037413246,
+            "squared_correction_d2": 0.00044485118314330674,
+            "with_share_R3_mse": 0.22054145730376348
+          },
+          "gain_R0_R1": -0.0655925316279091,
+          "gain_R0_R3": -0.04402580198972156,
+          "gain_R2_R3": -0.004643582037413246,
+          "mse": {
+            "R0": 0.17651565531404192,
+            "R1": 0.24210818694195102,
+            "R2": 0.21589787526635024,
+            "R3": 0.22054145730376348,
+            "R4": 0.22315691537166868
+          },
+          "n": 35
+        }
+      },
+      "by_original_week": {
+        "1": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.027276356024524728,
+            "base_R2_mse": 0.3747494169753462,
+            "gain_R2_R3": -0.02901743066389839,
+            "squared_correction_d2": 0.0017410746393735992,
+            "with_share_R3_mse": 0.4037668476392446
+          },
+          "gain_R0_R1": -0.3132338898323658,
+          "gain_R0_R3": -0.1853243752987309,
+          "gain_R2_R3": -0.02901743066389839,
+          "mse": {
+            "R0": 0.2184424723405137,
+            "R1": 0.5316763621728795,
+            "R2": 0.3747494169753462,
+            "R3": 0.4037668476392446,
+            "R4": 0.44838718938206423
+          },
+          "n": 28
+        },
+        "2": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.002149853599387277,
+            "base_R2_mse": 0.12888123456439685,
+            "gain_R2_R3": 0.0018316543329603974,
+            "squared_correction_d2": 0.0003181992664268473,
+            "with_share_R3_mse": 0.12704958023143645
+          },
+          "gain_R0_R1": -0.031360639620072794,
+          "gain_R0_R3": -0.012033309501082473,
+          "gain_R2_R3": 0.0018316543329603974,
+          "mse": {
+            "R0": 0.11501627073035398,
+            "R1": 0.14637691035042677,
+            "R2": 0.12888123456439685,
+            "R3": 0.12704958023143645,
+            "R4": 0.12427271660148984
+          },
+          "n": 27
+        },
+        "3": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0007974403015781642,
+            "base_R2_mse": 0.15541148057829984,
+            "gain_R2_R3": 0.00038457298354868663,
+            "squared_correction_d2": 0.00041286731802943924,
+            "with_share_R3_mse": 0.15502690759475116
+          },
+          "gain_R0_R1": -0.0016911506226526957,
+          "gain_R0_R3": -0.0522843092748224,
+          "gain_R2_R3": 0.00038457298354868663,
+          "mse": {
+            "R0": 0.10274259831992875,
+            "R1": 0.10443374894258145,
+            "R2": 0.15541148057829984,
+            "R3": 0.15502690759475116,
+            "R4": 0.15377977793170922
+          },
+          "n": 27
+        },
+        "4": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0039711777049832855,
+            "base_R2_mse": 0.31611484534795936,
+            "gain_R2_R3": 0.00391492041264524,
+            "squared_correction_d2": 0.000056257292338047704,
+            "with_share_R3_mse": 0.3121999249353141
+          },
+          "gain_R0_R1": -0.025410193651974167,
+          "gain_R0_R3": 0.011690809392047419,
+          "gain_R2_R3": 0.00391492041264524,
+          "mse": {
+            "R0": 0.32389073432736154,
+            "R1": 0.3493009279793357,
+            "R2": 0.31611484534795936,
+            "R3": 0.3121999249353141,
+            "R4": 0.3024752566865146
+          },
+          "n": 23
+        }
+      },
+      "context": "linear_week",
+      "full_original_heldout_group_risks": [
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.027276356024524728,
+            "base_R2_mse": 0.3747494169753462,
+            "gain_R2_R3": -0.02901743066389839,
+            "squared_correction_d2": 0.0017410746393735992,
+            "with_share_R3_mse": 0.4037668476392446
+          },
+          "fold": "week|1",
+          "mse": {
+            "R0": 0.2184424723405137,
+            "R1": 0.5316763621728795,
+            "R2": 0.3747494169753462,
+            "R3": 0.4037668476392446,
+            "R4": 0.44838718938206423
+          },
+          "n": 28,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 25,
+          "n_plant_with_nonbombus_visit": 23,
+          "n_plant_with_visits_outside_train_rate_range": 16,
+          "n_train": 77,
+          "original_heldout_water_codes": {
+            "A": 10,
+            "C": 10,
+            "D": 8
+          },
+          "original_heldout_week_counts": {
+            "1": 28
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.002149853599387277,
+            "base_R2_mse": 0.12888123456439685,
+            "gain_R2_R3": 0.0018316543329603974,
+            "squared_correction_d2": 0.0003181992664268473,
+            "with_share_R3_mse": 0.12704958023143645
+          },
+          "fold": "week|2",
+          "mse": {
+            "R0": 0.11501627073035398,
+            "R1": 0.14637691035042677,
+            "R2": 0.12888123456439685,
+            "R3": 0.12704958023143645,
+            "R4": 0.12427271660148984
+          },
+          "n": 27,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 24,
+          "n_plant_with_nonbombus_visit": 5,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 78,
+          "original_heldout_water_codes": {
+            "A": 9,
+            "C": 9,
+            "D": 9
+          },
+          "original_heldout_week_counts": {
+            "2": 27
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0007974403015781642,
+            "base_R2_mse": 0.15541148057829984,
+            "gain_R2_R3": 0.00038457298354868663,
+            "squared_correction_d2": 0.00041286731802943924,
+            "with_share_R3_mse": 0.15502690759475116
+          },
+          "fold": "week|3",
+          "mse": {
+            "R0": 0.10274259831992875,
+            "R1": 0.10443374894258145,
+            "R2": 0.15541148057829984,
+            "R3": 0.15502690759475116,
+            "R4": 0.15377977793170922
+          },
+          "n": 27,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 18,
+          "n_plant_with_nonbombus_visit": 2,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 78,
+          "original_heldout_water_codes": {
+            "A": 10,
+            "C": 7,
+            "D": 10
+          },
+          "original_heldout_week_counts": {
+            "3": 27
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0039711777049832855,
+            "base_R2_mse": 0.31611484534795936,
+            "gain_R2_R3": 0.00391492041264524,
+            "squared_correction_d2": 0.000056257292338047704,
+            "with_share_R3_mse": 0.3121999249353141
+          },
+          "fold": "week|4",
+          "mse": {
+            "R0": 0.32389073432736154,
+            "R1": 0.3493009279793357,
+            "R2": 0.31611484534795936,
+            "R3": 0.3121999249353141,
+            "R4": 0.3024752566865146
+          },
+          "n": 23,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 9,
+          "n_plant_with_nonbombus_visit": 2,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 82,
+          "original_heldout_water_codes": {
+            "A": 9,
+            "C": 6,
+            "D": 8
+          },
+          "original_heldout_week_counts": {
+            "4": 23
+          }
+        }
+      ],
+      "group_equal_R2_to_R3_gain": -0.00572157073368601,
+      "group_equal_model_mse": {
+        "R0": 0.1900230189295395,
+        "R1": 0.28294698736130586,
+        "R2": 0.24378924436650057,
+        "R3": 0.24951081510018658,
+        "R4": 0.2572287351504445
+      },
+      "n_groups_R3_better_than_R2": 3,
+      "n_original_heldout_groups": 4,
+      "n_original_plant_predictions": 105,
+      "n_weeks_R3_better_than_R2": 3,
+      "plant_weighted_R0_to_R3_gain": -0.0633978057075886,
+      "plant_weighted_R2_to_R3_gain": -0.006310540490976818,
+      "plant_weighted_model_mse": {
+        "R0": 0.18519395789925078,
+        "R1": 0.2827880693835864,
+        "R2": 0.24228122311586256,
+        "R3": 0.24859176360683938,
+        "R4": 0.25732561484651434
+      },
+      "policy": "week4",
+      "week_equal_R0_to_R3_gain": -0.05948779617064709,
+      "week_equal_R2_to_R3_gain": -0.00572157073368601,
+      "week_equal_model_mse": {
+        "R0": 0.1900230189295395,
+        "R1": 0.28294698736130586,
+        "R2": 0.24378924436650057,
+        "R3": 0.24951081510018658,
+        "R4": 0.2572287351504445
+      }
+    },
+    "week4__linear_week_vwc": {
+      "by_original_water_code": {
+        "A": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.006039296592144927,
+            "base_R2_mse": 0.3060521524553558,
+            "gain_R2_R3": -0.006907911526436217,
+            "squared_correction_d2": 0.0008686149342914104,
+            "with_share_R3_mse": 0.312960063981792
+          },
+          "gain_R0_R1": -0.09734036431795653,
+          "gain_R0_R3": -0.09232108792332863,
+          "gain_R2_R3": -0.006907911526436217,
+          "mse": {
+            "R0": 0.22063897605846336,
+            "R1": 0.3179793403764199,
+            "R2": 0.3060521524553558,
+            "R3": 0.312960063981792,
+            "R4": 0.32782778890889996
+          },
+          "n": 38
+        },
+        "C": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.02172922832837259,
+            "base_R2_mse": 0.16808611175073848,
+            "gain_R2_R3": -0.0241226065640803,
+            "squared_correction_d2": 0.002393378235707704,
+            "with_share_R3_mse": 0.19220871831481878
+          },
+          "gain_R0_R1": -0.08337022141901122,
+          "gain_R0_R3": -0.07097237960774545,
+          "gain_R2_R3": -0.0241226065640803,
+          "mse": {
+            "R0": 0.12123633870707333,
+            "R1": 0.20460656012608455,
+            "R2": 0.16808611175073848,
+            "R3": 0.19220871831481878,
+            "R4": 0.2198862837063933
+          },
+          "n": 32
+        },
+        "D": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.00800701098321112,
+            "base_R2_mse": 0.22718598424268377,
+            "gain_R2_R3": -0.008935857430241084,
+            "squared_correction_d2": 0.0009288464470300037,
+            "with_share_R3_mse": 0.23612184167292485
+          },
+          "gain_R0_R1": -0.05158819356222688,
+          "gain_R0_R3": -0.04247283234286536,
+          "gain_R2_R3": -0.008935857430241084,
+          "mse": {
+            "R0": 0.1936490093300595,
+            "R1": 0.24523720289228637,
+            "R2": 0.22718598424268377,
+            "R3": 0.23612184167292485,
+            "R4": 0.24114648100950373
+          },
+          "n": 35
+        }
+      },
+      "by_original_week": {
+        "1": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.04542536504886307,
+            "base_R2_mse": 0.37777827266542874,
+            "gain_R2_R3": -0.050326304803630484,
+            "squared_correction_d2": 0.004900939754767455,
+            "with_share_R3_mse": 0.4281045774690592
+          },
+          "gain_R0_R1": -0.25020485628879885,
+          "gain_R0_R3": -0.20849925879025144,
+          "gain_R2_R3": -0.050326304803630484,
+          "mse": {
+            "R0": 0.21960531867880778,
+            "R1": 0.46981017496760663,
+            "R2": 0.37777827266542874,
+            "R3": 0.4281045774690592,
+            "R4": 0.4994629077176001
+          },
+          "n": 28
+        },
+        "2": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.000754291215517877,
+            "base_R2_mse": 0.13243939675346839,
+            "gain_R2_R3": 0.0006827717681828216,
+            "squared_correction_d2": 0.00007151944733502047,
+            "with_share_R3_mse": 0.13175662498528556
+          },
+          "gain_R0_R1": -0.01888451153113041,
+          "gain_R0_R3": -0.0024385066472618067,
+          "gain_R2_R3": 0.0006827717681828216,
+          "mse": {
+            "R0": 0.12931811833802376,
+            "R1": 0.14820262986915417,
+            "R2": 0.13243939675346839,
+            "R3": 0.13175662498528556,
+            "R4": 0.12851737671119542
+          },
+          "n": 27
+        },
+        "3": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0003253848904186914,
+            "base_R2_mse": 0.15148484685349317,
+            "gain_R2_R3": 0.0002275416974729938,
+            "squared_correction_d2": 0.00009784319294567641,
+            "with_share_R3_mse": 0.15125730515602018
+          },
+          "gain_R0_R1": -0.003007304915223094,
+          "gain_R0_R3": -0.05377613554012946,
+          "gain_R2_R3": 0.0002275416974729938,
+          "mse": {
+            "R0": 0.09748116961589072,
+            "R1": 0.10048847453111381,
+            "R2": 0.15148484685349317,
+            "R3": 0.15125730515602018,
+            "R4": 0.14977895940893104
+          },
+          "n": 27
+        },
+        "4": {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0016384784820025768,
+            "base_R2_mse": 0.29202176546961345,
+            "gain_R2_R3": 0.0016251744702329152,
+            "squared_correction_d2": 0.000013304011769682976,
+            "with_share_R3_mse": 0.29039659099938053
+          },
+          "gain_R0_R1": -0.02502402974046697,
+          "gain_R0_R3": 0.0039090419413901345,
+          "gain_R2_R3": 0.0016251744702329152,
+          "mse": {
+            "R0": 0.29430563294077067,
+            "R1": 0.31932966268123764,
+            "R2": 0.29202176546961345,
+            "R3": 0.29039659099938053,
+            "R4": 0.27978180004953035
+          },
+          "n": 23
+        }
+      },
+      "context": "linear_week_vwc",
+      "full_original_heldout_group_risks": [
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": -0.04542536504886307,
+            "base_R2_mse": 0.37777827266542874,
+            "gain_R2_R3": -0.050326304803630484,
+            "squared_correction_d2": 0.004900939754767455,
+            "with_share_R3_mse": 0.4281045774690592
+          },
+          "fold": "week|1",
+          "mse": {
+            "R0": 0.21960531867880778,
+            "R1": 0.46981017496760663,
+            "R2": 0.37777827266542874,
+            "R3": 0.4281045774690592,
+            "R4": 0.4994629077176001
+          },
+          "n": 28,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 25,
+          "n_plant_with_nonbombus_visit": 23,
+          "n_plant_with_visits_outside_train_rate_range": 16,
+          "n_train": 77,
+          "original_heldout_water_codes": {
+            "A": 10,
+            "C": 10,
+            "D": 8
+          },
+          "original_heldout_week_counts": {
+            "1": 28
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.000754291215517877,
+            "base_R2_mse": 0.13243939675346839,
+            "gain_R2_R3": 0.0006827717681828216,
+            "squared_correction_d2": 0.00007151944733502047,
+            "with_share_R3_mse": 0.13175662498528556
+          },
+          "fold": "week|2",
+          "mse": {
+            "R0": 0.12931811833802376,
+            "R1": 0.14820262986915417,
+            "R2": 0.13243939675346839,
+            "R3": 0.13175662498528556,
+            "R4": 0.12851737671119542
+          },
+          "n": 27,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 24,
+          "n_plant_with_nonbombus_visit": 5,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 78,
+          "original_heldout_water_codes": {
+            "A": 9,
+            "C": 9,
+            "D": 9
+          },
+          "original_heldout_week_counts": {
+            "2": 27
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0003253848904186914,
+            "base_R2_mse": 0.15148484685349317,
+            "gain_R2_R3": 0.0002275416974729938,
+            "squared_correction_d2": 0.00009784319294567641,
+            "with_share_R3_mse": 0.15125730515602018
+          },
+          "fold": "week|3",
+          "mse": {
+            "R0": 0.09748116961589072,
+            "R1": 0.10048847453111381,
+            "R2": 0.15148484685349317,
+            "R3": 0.15125730515602018,
+            "R4": 0.14977895940893104
+          },
+          "n": 27,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 18,
+          "n_plant_with_nonbombus_visit": 2,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 78,
+          "original_heldout_water_codes": {
+            "A": 10,
+            "C": 7,
+            "D": 10
+          },
+          "original_heldout_week_counts": {
+            "3": 27
+          }
+        },
+        {
+          "R2_R3_correction_decomposition": {
+            "alignment_2ed": 0.0016384784820025768,
+            "base_R2_mse": 0.29202176546961345,
+            "gain_R2_R3": 0.0016251744702329152,
+            "squared_correction_d2": 0.000013304011769682976,
+            "with_share_R3_mse": 0.29039659099938053
+          },
+          "fold": "week|4",
+          "mse": {
+            "R0": 0.29430563294077067,
+            "R1": 0.31932966268123764,
+            "R2": 0.29202176546961345,
+            "R3": 0.29039659099938053,
+            "R4": 0.27978180004953035
+          },
+          "n": 23,
+          "n_plant_guild_share_outside_train_range": 0,
+          "n_plant_with_any_observed_visit": 9,
+          "n_plant_with_nonbombus_visit": 2,
+          "n_plant_with_visits_outside_train_rate_range": 0,
+          "n_train": 82,
+          "original_heldout_water_codes": {
+            "A": 9,
+            "C": 6,
+            "D": 8
+          },
+          "original_heldout_week_counts": {
+            "4": 23
+          }
+        }
+      ],
+      "group_equal_R2_to_R3_gain": -0.011947704216935473,
+      "group_equal_model_mse": {
+        "R0": 0.18517755989337323,
+        "R1": 0.2594577355122781,
+        "R2": 0.23843107043550094,
+        "R3": 0.2503787746524364,
+        "R4": 0.26438526097181425
+      },
+      "n_groups_R3_better_than_R2": 3,
+      "n_original_heldout_groups": 4,
+      "n_original_plant_predictions": 105,
+      "n_weeks_R3_better_than_R2": 3,
+      "plant_weighted_R0_to_R3_gain": -0.06919872971937743,
+      "plant_weighted_R2_to_R3_gain": -0.012830276743938995,
+      "plant_weighted_model_mse": {
+        "R0": 0.18134818338476225,
+        "R1": 0.259180256757797,
+        "R2": 0.23771663636020068,
+        "R3": 0.2505469131041397,
+        "R4": 0.2660375608807182
+      },
+      "policy": "week4",
+      "week_equal_R0_to_R3_gain": -0.06520121475906318,
+      "week_equal_R2_to_R3_gain": -0.011947704216935473,
+      "week_equal_model_mse": {
+        "R0": 0.18517755989337323,
+        "R1": 0.2594577355122781,
+        "R2": 0.23843107043550094,
+        "R3": 0.2503787746524364,
+        "R4": 0.26438526097181425
+      }
+    }
+  },
+  "n_original_published_studies_added": 0,
+  "not_genetic_offspring_or_ancestral_floral_state_evidence": true,
+  "not_independent_causal_pollinator_phenology_mechanism": true,
+  "original_raw_plant_ids_or_author_observations_redistributed": false,
+  "primary_full_season_guild_rescue_gate_pass": false,
+  "primary_verdict": "GUILD_COMPOSITION_DOES_NOT_RESCUE_WHOLE_WEEK_TRANSFER",
+  "primary_whole_week_guild_share_placebo": {
+    "guild_share_only_shuffled_within_original_week_water_and_visitor_positive": true,
+    "minimum_original_positive_visitor_stratum_n": 2,
+    "n_placebos": 200,
+    "n_source_positive_visitor_strata": 12,
+    "n_source_shuffles_at_or_above_observed": 120,
+    "not_a_causal_randomization_p_value": true,
+    "observed_week_equal_gain": -0.00572157073368601,
+    "original_no_visit_plants_never_given_artificial_positive_share": true,
+    "placebo_max": 0.045180171463440305,
+    "placebo_median": -0.0014204945336895106,
+    "placebo_min": -0.05658091883270527,
+    "placebo_q025": -0.036003333798580874,
+    "placebo_q975": 0.031983241658196236,
+    "seed": 20261209
+  },
+  "same_original_105_plant_cohort": 105,
+  "source_original_author_sha256": "152e09ab8bd0f49c2c5052e284fbaeb3f7362fd0f82998ed1a27001bd0e7250d",
+  "source_phaseA_guild_quality": {
+    "original_source_week_guild_counts": {
+      "1": {
+        "count_bomb": 116,
+        "count_nonbomb": 95,
+        "n": 28,
+        "n_nonbomb_positive": 23,
+        "n_visit_positive": 25
+      },
+      "2": {
+        "count_bomb": 57,
+        "count_nonbomb": 8,
+        "n": 27,
+        "n_nonbomb_positive": 5,
+        "n_visit_positive": 24
+      },
+      "3": {
+        "count_bomb": 26,
+        "count_nonbomb": 4,
+        "n": 27,
+        "n_nonbomb_positive": 2,
+        "n_visit_positive": 18
+      },
+      "4": {
+        "count_bomb": 24,
+        "count_nonbomb": 4,
+        "n": 23,
+        "n_nonbomb_positive": 2,
+        "n_visit_positive": 9
+      }
+    },
+    "raw_original_ids_and_seed_outcomes_exported": false,
+    "source_phasea_count_replay": {
+      "n_original_plants": 105,
+      "positive_encounter_plants": 76,
+      "sum_bomb": 223,
+      "sum_disagrees_sVis": 1,
+      "sum_matches_sVis": 104,
+      "sum_nonbomb": 111,
+      "zero_encounter_plants": 29
+    },
+    "zero_encounters_do_not_imply_zero_percent_nonbomb": true
+  },
+  "source_v59_negative_result_still_not_established": true
+}
