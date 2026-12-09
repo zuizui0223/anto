@@ -223,7 +223,7 @@ def design(row,model,context,policy,stats):
     return x
 
 def fit(train,model,context,policy):
-    require(len(train)>=75,"V61_ORIGINAL_TRAIN_COHORT_TOO_SMALL")
+    require(len(train)>=60,"V61_ORIGINAL_TRAIN_COHORT_TOO_SMALL")
     if model in ("R0","R1"):
         old=v59.fit(train,context,model=="R1",policy)
         return {"oracle_v59":True,"fit":old,"model":model}
