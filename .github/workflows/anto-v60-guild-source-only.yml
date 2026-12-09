@@ -1,0 +1,33 @@
+name: ANTO v60 original Mertensia bumblebee vs other visit-count source audit
+on:
+  push:
+    branches: ['analysis/anto-v60-*']
+    paths:
+      - 'docs/ANTO_V60*'
+      - 'data/external/anto_v60*'
+      - 'scripts/audit_original_Mertensia_guild_counts_v60.py'
+      - 'tests/test_original_Mertensia_guild_counts_v60.py'
+      - 'results/anto_v60_phasea_original_guild_source_20261209.json'
+      - '.github/workflows/anto-v60-guild-source-only.yml'
+  pull_request:
+    branches: ['analysis/anto-v59-*']
+permissions:
+  contents: read
+jobs:
+  pinned_original_Mertensia_source_guild_counts_only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Adversarial guild-count source grain tests and no-seed-outcome controls
+        run: python -m unittest discover -s tests -p 'test_original_Mertensia_guild_counts_v60.py' -v
+      - name: Double SHA256/MD5 original Excel and DOCX source-only guild-count audit
+        run: |
+          if [ -f results/anto_v60_phasea_original_guild_source_20261209.json ]; then
+            python scripts/audit_original_Mertensia_guild_counts_v60.py --check
+          else
+            python scripts/audit_original_Mertensia_guild_counts_v60.py
+          fi
