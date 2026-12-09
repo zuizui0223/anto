@@ -1,0 +1,34 @@
+{
+  "analysis_type": "V60_PHASEA_ORIGINAL_MERTENSIA_GUILD_FIELD_SOURCE_ONLY",
+  "date": "2026-12-09",
+  "source_original_doi": "10.7280/D16D7Z",
+  "source_original_paper_doi": "10.3389/fevo.2021.641693",
+  "source_zenodo_record": 4731053,
+  "source_original_excel_sha256": "152e09ab8bd0f49c2c5052e284fbaeb3f7362fd0f82998ed1a27001bd0e7250d",
+  "source_original_zenodo_md5": "db86f8286007b6176bf957334eba9ca4",
+  "v59_original_source_result_git_blob_sha1": "d33e19aa719f354ce09e9f6a575474e91e088564",
+  "source_original_rows": 115,
+  "source_v58_complete_plants": 105,
+  "source_four_weeks": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "guild_columns": [
+    "sBombVis",
+    "sNonBombVis",
+    "sVis",
+    "sbbVis",
+    "sflyVisits"
+  ],
+  "separate_original_per_flower_visitation_rate": "mVisRate",
+  "original_guild_sums_need_audit": true,
+  "source_dictionary_bounds": "original DOCX verified with SHA256, bounded snippets only",
+  "new_seed_or_visitor_model_fit": false,
+  "no_seed_outcome_numeric_aggregate_or_correlation": true,
+  "do_not_rehost_plant_observations": true,
+  "causal_guild_mechanism_established": false,
+  "new_original_biological_studies": 0,
+  "question_after_v59_observations": true
+}
