@@ -1,0 +1,75 @@
+{
+  "analysis_type": "V61_ORIGINAL_MERTENSIA_WITHHELD_WEEK_GUILD_SHARE_RESCUE",
+  "frozen_date": "2026-12-09",
+  "source_dryad_doi": "10.7280/D16D7Z",
+  "source_author_excel_sha256": "152e09ab8bd0f49c2c5052e284fbaeb3f7362fd0f82998ed1a27001bd0e7250d",
+  "source_zenodo_record": 4731053,
+  "source_zenodo_md5": "db86f8286007b6176bf957334eba9ca4",
+  "v59_result_blob_sha1": "d33e19aa719f354ce09e9f6a575474e91e088564",
+  "v60_source_only_blob_sha1": "ff9a9f870db905c7a3bdc29c39e16a2576fb4feb",
+  "source_original_complete_plant_records": 105,
+  "source_original_groups": 20,
+  "source_original_weeks": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "source_original_water_codes": [
+    "A",
+    "C",
+    "D"
+  ],
+  "source_no_visit_plant_count": 29,
+  "source_positive_visit_plant_count": 76,
+  "source_group_counts_equal_sVis_n": 104,
+  "source_group_counts_disagree_sVis_n": 1,
+  "source_group_counts_sum_Bombus": 223,
+  "source_group_counts_sum_nonBombus": 111,
+  "source_registered_guild_fields": [
+    "sBombVis",
+    "sNonBombVis",
+    "sVis"
+  ],
+  "nonbomb_share_masked": "nonbomb/(bomb+nonbomb) if total>0, else 0 with a shared visit-positive indicator in R2 and R3; NOT literal 0% share of zero-visit plants",
+  "source_nonbomb_count_alternative": "log1p(sNonBombVis) count, not original per-plant mean visit rate",
+  "original_total_visit_rate": "log1p(mVisRate)",
+  "models": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "R0": "original v59 baseline flower morphology numeric week, water-code factors",
+  "R1": "R0+original mean normalized plant visit rate; exact frozen v59 replay",
+  "R2": "R1+has any counted visit binary feature",
+  "R3": "R2+nonbomb_share_masked primary",
+  "R4": "R2+log1p(sNonBombVis) secondary raw count",
+  "training_only_standardize_numeric": true,
+  "ridge_alpha": 5,
+  "primary_holdout": "four original whole phenology-week groups",
+  "secondary_holdouts": [
+    "20 original week-array groups",
+    "safe16 week4 pooled",
+    "three original whole water codes"
+  ],
+  "secondary_context": "add original mVWC to week4 and water3",
+  "original_mseed_unit_not_claimed": true,
+  "model_R0_R1_source_mse_replay_tolerance": 1e-10,
+  "permutations": 200,
+  "permutation_seed": 20261209,
+  "permutation_strata": "original week x water code, visit-positive plants only; no visit plants kept inactive",
+  "positive_full_rescue_gate": [
+    "R2_R3_equal_week_MSE_gain_positive",
+    "R2_R3_plant_weighted_MSE_gain_positive",
+    "R0_R3_equal_week_and_weighted_gain_positive",
+    "at_least_three_of_four_week_folds_R3_better_than_R2",
+    "observed_R2_R3_equal_week_gain_greater_than_placebo_q975"
+  ],
+  "no_independent_original_study_added": true,
+  "not_causal_pollinator_effect": true,
+  "posthoc_scientific_question": true,
+  "original_raw_plant_rows_not_rehosted": true,
+  "prior_v59_season_failure_remains": true
+}
